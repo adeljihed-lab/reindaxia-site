@@ -102,6 +102,10 @@ Avant l'audit, demander que le plan d'audit montre la répartition du temps par 
 
 En réunion de clôture, après le décompte des majeures, poser deux questions : où se situent les écarts, au siège ou sur le terrain, et lesquels pourraient conduire à un accident ou à une réclamation client. Puis exiger que chaque action corrective porte sa preuve d'efficacité et sa date de vérification, et faire revoir chaque mois les écarts ouverts depuis plus de trois mois.
 
+> **Leçon retenue.** Le nombre de majeures dit si le certificat est maintenu ; l'endroit où se trouvent les écarts dit où le prochain incident se prépare.
+>
+> **À relier à :** [ISO 9001:2026 : peu de texte nouveau, mais il vise la direction](/blog/iso-9001-2026-ce-qui-change.html) ; [API Q2 2026 : cinq nouveautés racontées par un audit de transition](/blog/api-q2-troisieme-edition-services-site-de-puits.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## Références
 
 - ISO 19011:2018, *Lignes directrices pour l'audit des systèmes de management*.

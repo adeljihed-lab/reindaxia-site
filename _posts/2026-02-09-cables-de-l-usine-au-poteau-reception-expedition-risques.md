@@ -105,6 +105,10 @@ Après un incident, la traçabilité décide de l'issue. Pour chaque touret : nu
 
 Pour le prochain approvisionnement, nous recommandons d'ajouter au marché trois documents qui manquent dans la plupart des consultations de câbles : une clause d'emballage avec contrôle avant expédition, un modèle de procès-verbal de réception contradictoire, et une note de calcul de courant admissible établie avec les températures et le mode de pose réels du site.
 
+> **Leçon retenue.** Après un claquage, la traçabilité du touret décide de l'issue ; sans elle, la discussion dure plus longtemps que la réparation.
+>
+> **À relier à :** [FAT : ce que l'acheteur doit avoir vérifié avant de signer la note de libération](/blog/preparer-un-essai-de-reception-en-usine-fat.html) ; [Platine repercée au chantier : 26 photos de contrôles, de l'usine à la mise sous tension](/blog/reception-skids-cables-tableaux-ce-que-montrent-les-controles-terrain.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## Références
 
 - IEC 60502-2, *Câbles d'énergie à isolant extrudé et leurs accessoires pour des tensions assignées de 1 kV à 30 kV — Partie 2 : câbles de tensions assignées de 6 kV à 30 kV*.

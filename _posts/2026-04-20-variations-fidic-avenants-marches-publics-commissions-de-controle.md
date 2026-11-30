@@ -105,6 +105,10 @@ L'entrepreneur y a intérêt autant que le maître d'ouvrage. Il remet ses élé
 
 Pour le mur, deux actions auraient suffi : basculer en demande de proposition, puisque la variation faisait franchir la limite, et ouvrir le dossier d'avenant la même semaine en invoquant la stabilité du talus. Le prix aurait été connu avant le premier coulage, la commission aurait reçu le dossier pendant les travaux, et l'entrepreneur aurait été payé dans le trimestre. Pour la route d'accès, une lettre dans les 28 jours suffisait.
 
+> **Leçon retenue.** Deux horloges tournent en même temps, la Clause 13 et l'avenant ; les caler le lundi matin évite des mois d'impayés.
+>
+> **À relier à :** [FIDIC Red Book in public works: why the Engineer's clocks matter more than the form](/blog/fidic-red-book-public-works-golden-principles-project-control.html) ; [Marchés publics en Tunisie : les étapes du décret 2014-1039 où l'on perd des semaines](/blog/marches-publics-tunisie-du-besoin-a-la-cloture.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## Références
 
 - FIDIC, *Conditions of Contract for Construction* (Red Book), deuxième édition, 2017, sous-clauses 3.2, 3.5, 3.7, 12, 13.1, 13.2, 13.3, 20.1 et 20.2.

@@ -99,6 +99,10 @@ Measuring the dossier cycle shows a blockage weeks before it appears on the prog
 
 Five documents should be signed by both parties before any subsystem is offered for mechanical completion: the system and subsystem breakdown, the definition of incomplete work versus punch item, the punch categorisation matrix, the ITR set per equipment type, and the MC dossier content, including hazardous-area records and red-lines. The earthing strategy, the energisation procedure, the preservation register and the temporary-items list follow shortly after, before cable pulling and before the first switchboard is ready. Every requirement added after the first dossier is paid for again on every dossier already submitted.
 
+> **Lesson learned.** A flat certificate curve is set at contract stage: definitions, punch categories and ITRs agreed late cost months at the end.
+>
+> **Related stories:** [Site changes on EPC projects: the small ones cost the most at mechanical completion](/blog/gestion-des-modifications-chantier-contrat-epc.html); [The Performance Certificate is won at taking over: FIDIC Clauses 9 to 11, read backwards](/blog/fidic-tests-on-completion-taking-over-defects-period-quality-engineer.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## References
 
 - IEC 60079-14, *Explosive atmospheres — Part 14: Electrical installations design, selection and erection*.

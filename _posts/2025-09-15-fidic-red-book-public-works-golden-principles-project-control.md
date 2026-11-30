@@ -90,6 +90,10 @@ In each of these cases, most of the damage was done before signature. The table 
 | Programme (8.3, 4.20, 8.4) | Programme requirements and delay analysis method in the Specification | Initial programme reviewed point by point; monthly reports answered; early warnings logged |
 | DAAB (Clause 21) | Members or selection process ready; fees budgeted | Visits kept; registers on every agenda; informal assistance used early |
 
+> **Lesson learned.** Most of the damage on a FIDIC public works contract is done before signature, in Particular Conditions that switch off the clocks.
+>
+> **Related stories:** [Variation FIDIC et avenant public : deux horloges à caler avant d'instruire les travaux](/blog/variations-fidic-avenants-marches-publics-commissions-de-controle.html); [The Performance Certificate is won at taking over: FIDIC Clauses 9 to 11, read backwards](/blog/fidic-tests-on-completion-taking-over-defects-period-quality-engineer.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## References
 
 - FIDIC, *Conditions of Contract for Construction* (Red Book), Second Edition, 2017, Sub-Clauses 3.2, 3.7, 4.20, 8.3, 8.4, 20.2 and Clause 21.

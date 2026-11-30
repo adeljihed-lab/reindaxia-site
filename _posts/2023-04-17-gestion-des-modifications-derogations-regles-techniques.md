@@ -94,6 +94,10 @@ Deux de ces indices suffisent en général à montrer que le circuit existe sur 
 
 Sur un site existant, le premier contrôle utile prend une heure : sortir la liste des modifications temporaires et des dérogations ouvertes, et vérifier pour chacune la date d'échéance et le nom de l'approbateur. Les lignes sans échéance ou à échéance dépassée sont les premières à traiter. À Flixborough, la tuyauterie provisoire était en service depuis environ deux mois sans qu'aucun calcul ait été fait.
 
+> **Leçon retenue.** Une modification temporaire sans date d'échéance devient permanente sans avoir été calculée : Flixborough a commencé ainsi.
+>
+> **À relier à :** [Site changes on EPC projects: the small ones cost the most at mechanical completion](/blog/gestion-des-modifications-chantier-contrat-epc.html) ; [Permit to work, isolation and overrides: why three registers must be read as one](/blog/permit-to-work-isolation-overrides-barriers.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## Références
 
 - *The Flixborough Disaster: Report of the Court of Inquiry*, HMSO, 1975.

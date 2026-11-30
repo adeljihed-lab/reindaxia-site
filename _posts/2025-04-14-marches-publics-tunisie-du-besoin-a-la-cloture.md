@@ -108,6 +108,10 @@ L'exécution suit le CCAG et le cahier des clauses administratives particulière
 
 Pour l'acheteur, nous relisons quatre points avant tout envoi : le besoin est-il au plan prévisionnel, l'allotissement est-il justifié, le délai d'exécution est-il expliqué, l'acceptabilité des prix repose-t-elle sur une estimation écrite ? Pour le soumissionnaire, la relecture porte sur la soumission signée et chiffrée, la garantie valable au-delà de la validité de l'offre, le bordereau et le détail estimatif présents, et les questions posées avant la date limite.
 
+> **Leçon retenue.** Quarante dossiers retirés pour trois offres reçues : le signal était dans la procédure, et il fallait le lire avant la commission.
+>
+> **À relier à :** [Marchés publics d'infrastructures : les retards qui naissent loin du chantier](/blog/marches-publics-infrastructures-ou-se-jouent-les-retards.html) ; [Variation FIDIC et avenant public : deux horloges à caler avant d'instruire les travaux](/blog/variations-fidic-avenants-marches-publics-commissions-de-controle.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## Références
 
 - Décret n° 2014-1039 du 13 mars 2014, portant réglementation des marchés publics, notamment ses articles 10, 17, 30, 31, 32, 53, 54, 56 et 155.

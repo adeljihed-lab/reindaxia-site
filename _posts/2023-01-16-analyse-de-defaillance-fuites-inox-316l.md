@@ -111,6 +111,10 @@ Le séchage après épreuve mérite un point d'arrêt à lui seul dans le plan d
 
 Sur un réseau inox en eau chlorurée, nous demandons désormais trois documents avant de signer la fin des essais : l'analyse de l'eau d'épreuve, l'enregistrement de vidange et de séchage, et le programme de préservation jusqu'à la mise en service. Si une fuite apparaît malgré tout, la première étape reste la même : répartir les défaillances par soudeur, par position et par fluide à partir des enregistrements qualité existants, avant de commander la moindre réparation.
 
+> **Leçon retenue.** Avant de refaire des soudures, répartir les fuites par soudeur, position et fluide : les données qualité existantes ont désigné la cause avant le laboratoire.
+>
+> **À relier à :** [Rebouilleur inox percé : prélever quatre tubes avant d'en boucher cent](/blog/corrosion-sous-contrainte-chlorures-echangeur.html) ; [Massifs en béton menacés de démolition : reprendre la maîtrise avec ISO 10005 et Six Sigma](/blog/qualite-construction-iso-10005-six-sigma-pmbok-beton.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## Références utiles
 
 - API RP 571, *Damage Mechanisms Affecting Fixed Equipment in the Refining Industry* (piqûres par chlorures, corrosion microbiologique).

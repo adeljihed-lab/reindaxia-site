@@ -87,6 +87,10 @@ Notre proposition est de réparer et de comprendre en parallèle. Prélever troi
 
 La carte de la plaque tubulaire est l'outil le moins coûteux de toute cette démarche. Tenue à jour à chaque arrêt, avec la position des tubes bouchés et la date, elle montre si le mécanisme est toujours actif, s'il reste localisé et à quelle vitesse l'échangeur approche de sa limite de bouchage. Dans ce cas, elle désignait déjà la moitié inférieure du faisceau avant toute analyse de laboratoire. Sur une raffinerie où nous avons repris l'historique d'un échangeur de tête de colonne, les cartes des arrêts précédents existaient sur des feuilles séparées, sans date ni orientation ; superposées, elles montraient une progression régulière depuis l'entrée côté calandre que personne n'avait vue. Une carte par arrêt, datée, orientée et classée avec le rapport d'inspection, suffit à faire parler l'équipement.
 
+> **Leçon retenue.** Prélever quatre tubes coûte moins cher que d'en boucher cent sans savoir pourquoi ils ont percé ; la carte des tubes bouchés le montrait déjà.
+>
+> **À relier à :** [Fuites aux soudures d'un réseau inox 316L : avant de refaire les joints, lire les données](/blog/analyse-de-defaillance-fuites-inox-316l.html) ; [The Performance Certificate is won at taking over: FIDIC Clauses 9 to 11, read backwards](/blog/fidic-tests-on-completion-taking-over-defects-period-quality-engineer.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## Références utiles
 
 - API RP 571, *Damage Mechanisms Affecting Fixed Equipment in the Refining Industry* (fissuration par les chlorures, corrosion sous dépôts).

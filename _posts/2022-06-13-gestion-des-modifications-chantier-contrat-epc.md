@@ -90,6 +90,10 @@ A TQ register with dates and replies is therefore also the contract file: who as
 - Every change linked to its contractual effect and, where needed, notified within the time limit.
 - Three indicators reviewed monthly: open TQs and their age, mark-ups not yet incorporated, deviations found during completion walkdowns. When the second figure keeps rising during construction, expect acceptance difficulties a few months later.
 
+> **Lesson learned.** The small field changes nobody routed are the ones that resurface at mechanical completion, with no drawing, no notice and no owner.
+>
+> **Related stories:** [Mechanical completion: why the certificate curve stays flat when construction is done](/blog/mechanical-completion-securiser-avancement-et-securite.html); [Modifications et dérogations : la vanne « sans importance » qui demande une analyse](/blog/gestion-des-modifications-derogations-regles-techniques.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## References
 
 - ISO 10007:2017, *Quality management — Guidelines for configuration management*.

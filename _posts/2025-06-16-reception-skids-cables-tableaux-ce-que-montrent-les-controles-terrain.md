@@ -176,6 +176,10 @@ Le **volume injecté** vérifie la cohérence avec la pression, donc l'absence d
 
 Tous ces défauts ont été vus avec des instruments ordinaires, parce qu'un point d'arrêt était placé au bon moment. Dans un plan d'inspection, nous en cherchons un pour les essais de matière chez le câblier, le skid avant peinture finale et avant expédition, l'arrivée sur site avec contrôle du serrage, les tiges d'ancrage avant bétonnage puis avant levage, la platine avant calage, les soudures avant reprise de revêtement. Chacun avec son critère écrit, ses instruments étalonnés et une personne habilitée à refuser la libération. La procédure de modification de chantier, elle, doit dire qui décide de chaque type d'écart, et les monteurs la connaissent avant le premier levage.
 
+> **Leçon retenue.** Chaque défaut de cette série a été trouvé avec des instruments ordinaires, parce qu'un point d'arrêt était placé au bon moment.
+>
+> **À relier à :** [FAT : ce que l'acheteur doit avoir vérifié avant de signer la note de libération](/blog/preparer-un-essai-de-reception-en-usine-fat.html) ; [Câbles reçus conformes en usine, claqués sur site : ce que le PV d'essais ne couvre pas](/blog/cables-de-l-usine-au-poteau-reception-expedition-risques.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## Références
 
 - IEC 60502-1, *Câbles d'énergie à isolant extrudé — Câbles de tension assignée 1 kV et 3 kV*.

@@ -111,6 +111,10 @@ Tunisian public works contracts use *réception provisoire* and *réception déf
 
 Scheduled three months before expiry, the close-out review leaves time to agree attribution on the remaining defects, to give the notices an extension under 11.3 requires, and to answer a letter like the one on the employer's desk with a dated list of what remains.
 
+> **Lesson learned.** The Performance Certificate is won at taking over: the list signed that day follows the project for a year.
+>
+> **Related stories:** [Mechanical completion: why the certificate curve stays flat when construction is done](/blog/mechanical-completion-securiser-avancement-et-securite.html); [Plan qualité EPC refusé : pourquoi, et comment le faire accepter au premier tour](/blog/plan-qualite-projet-aligne-sur-le-contrat.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## References
 
 - FIDIC, *Conditions of Contract for Construction* (Red Book), Second Edition, 2017, Sub-Clauses 1.1.27, 4.4, 4.5, 4.9, 7.3, 7.4, 7.5, 9.1 to 9.4, 10.1 to 10.3 and 11.1 to 11.11.

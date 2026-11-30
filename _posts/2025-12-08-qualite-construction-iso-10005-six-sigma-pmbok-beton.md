@@ -105,6 +105,10 @@ Le PMBOK reprend la distinction classique entre coûts de conformité (préventi
 
 La réponse qui a le plus de chances d'être acceptée contient trois pièces : un plan de reconnaissance du béton déjà coulé, avec une règle de décision massif par massif ; le plan qualité du processus de bétonnage, avec ses points d'arrêt et son plan de prélèvement ; la liste des moyens mobilisés avant le prochain coulage, vibreur de secours et moules compris. Le maître d'œuvre peut vérifier chacune à sa prochaine visite.
 
+> **Leçon retenue.** Un processus sans éprouvettes ni vibreur de secours produit du béton dont personne ne peut prouver la qualité : la mesure vient avant l'amélioration.
+>
+> **À relier à :** [Plan qualité EPC refusé : pourquoi, et comment le faire accepter au premier tour](/blog/plan-qualite-projet-aligne-sur-le-contrat.html) ; [Fuites aux soudures d'un réseau inox 316L : avant de refaire les joints, lire les données](/blog/analyse-de-defaillance-fuites-inox-316l.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## Références
 
 - ISO 9001:2015, *Systèmes de management de la qualité — Exigences*, notamment 8.1, 8.4, 8.5.1, 8.7, 9.1 et 10.2.

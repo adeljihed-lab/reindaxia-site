@@ -90,6 +90,10 @@ Chaque incident, et surtout chaque presque-accident, appelle une enquête propor
 
 Pour un maître d'ouvrage, la décision se prend avant la mobilisation, quand le refus d'un plan ne coûte encore qu'un délai de réécriture. Nous recommandons d'écrire dans les pièces de consultation les cinq tests ci-dessus comme critères d'acceptation, d'exiger la réécriture avant l'accès au site de tout plan qui en échoue deux, et de fixer une revue du plan à chaque changement de phase : génie civil, montage, essais, mise en service. Un plan accepté en l'état au démarrage se corrige ensuite par fiches d'écart, sur un chantier déjà en cours.
 
+> **Leçon retenue.** Un plan HSE se refuse avant la mobilisation, quand le refus ne coûte qu'une réécriture ; après, chaque défaut se corrige sur un chantier en cours.
+>
+> **À relier à :** [PGES de chantier : le document qui conditionne l'ordre de service de chaque site](/blog/pges-chantier-plan-gestion-environnementale-sociale.html) ; [Permit to work, isolation and overrides: why three registers must be read as one](/blog/permit-to-work-isolation-overrides-barriers.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## Références
 
 - ISO 45001:2018, *Systèmes de management de la santé et de la sécurité au travail*, notamment 5, 6.1.2, 6.1.3, 8.1.2, 8.1.3, 8.2, 9.1 et 10.2.

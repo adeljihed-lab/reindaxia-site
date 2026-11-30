@@ -88,6 +88,10 @@ Deux lignes types montrent ce que cela donne. Sous « propreté », la cause « 
 
 Pour un projet de réseau électrique, quatre familles couvrent l'essentiel des leçons évoquées ici : emballage et réception des matériels, réceptions en usine, mise à la terre et limites de sous-systèmes, bétonnage des massifs et dallages. Avant d'émettre la première commande, vérifiez que chacune a une ligne dans la spécification d'achat, l'ITP ou la check-list de réception du nouveau projet, avec un nom en face. Si l'une manque, la base de leçons de votre entreprise contient déjà la fiche qui décrira l'incident.
 
+> **Leçon retenue.** Une leçon n'est apprise que lorsqu'elle est devenue une ligne d'ITP, de spécification d'achat ou de check-list, avec un nom en face.
+>
+> **À relier à :** [Câbles reçus conformes en usine, claqués sur site : ce que le PV d'essais ne couvre pas](/blog/cables-de-l-usine-au-poteau-reception-expedition-risques.html) ; [Massifs en béton menacés de démolition : reprendre la maîtrise avec ISO 10005 et Six Sigma](/blog/qualite-construction-iso-10005-six-sigma-pmbok-beton.html) ; [FAT : ce que l'acheteur doit avoir vérifié avant de signer la note de libération](/blog/preparer-un-essai-de-reception-en-usine-fat.html).
+
 ## Références
 
 - ISO 9001:2015, *Systèmes de management de la qualité. Exigences*, paragraphes 7.1.6, 7.5.3, 8.4 et 10.2.

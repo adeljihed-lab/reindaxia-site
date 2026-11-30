@@ -88,6 +88,10 @@ Nous conseillons d'appliquer volontairement la démarche européenne ou IECEx, m
 
 Pour tout skid comportant du matériel Ex, nous demandons trois lignes dans le plan d'inspection et d'essais : une inspection Ex à l'arrivée sur site des éléments démontés pour le transport et des raccordements faits sur place, la vérification de chaque scellé et de chaque entrée de câble contre le registre Ex du fabricant, et une règle d'extension d'échantillonnage signée avant la livraison. Sans ces lignes, la documentation du constructeur atteste un état que le matériel n'a plus.
 
+> **Leçon retenue.** Le certificat Ex atteste l'état du matériel à l'usine ; démontage, transport et raccordements sur site peuvent le défaire.
+>
+> **À relier à :** [Platine repercée au chantier : 26 photos de contrôles, de l'usine à la mise sous tension](/blog/reception-skids-cables-tableaux-ce-que-montrent-les-controles-terrain.html) ; [FAT : ce que l'acheteur doit avoir vérifié avant de signer la note de libération](/blog/preparer-un-essai-de-reception-en-usine-fat.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## Références
 
 - Directive 1999/92/CE du 16 décembre 1999 concernant les prescriptions minimales visant à améliorer la protection en matière de sécurité et de santé des travailleurs susceptibles d'être exposés au risque d'atmosphères explosives.

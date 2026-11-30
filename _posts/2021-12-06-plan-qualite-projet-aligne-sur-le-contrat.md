@@ -101,6 +101,10 @@ Nous passons chaque plan au crible de ces questions :
 
 Puis nous confions le plan à quelqu'un qui n'a pas participé à sa rédaction, le contrat ouvert à côté. Ce lecteur trouve en général, en une demi-journée, les exigences que l'équipe ne voyait plus.
 
+> **Leçon retenue.** Le plan qualité refusé l'est presque toujours pour la même raison : il décrit l'entreprise au lieu de répondre au contrat, exigence par exigence.
+>
+> **À relier à :** [The Performance Certificate is won at taking over: FIDIC Clauses 9 to 11, read backwards](/blog/fidic-tests-on-completion-taking-over-defects-period-quality-engineer.html) ; [Massifs en béton menacés de démolition : reprendre la maîtrise avec ISO 10005 et Six Sigma](/blog/qualite-construction-iso-10005-six-sigma-pmbok-beton.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## Références utiles
 
 - ISO 10005:2018, *Management de la qualité — Lignes directrices pour les plans qualité*.

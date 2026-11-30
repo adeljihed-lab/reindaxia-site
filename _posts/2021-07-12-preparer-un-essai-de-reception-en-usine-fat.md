@@ -119,6 +119,10 @@ Plutôt que de multiplier les FAT, nous proposons un **plan de contrôle fournis
 
 Si l'un des points de la première colonne manque quinze jours avant la date prévue, nous recommandons de décaler l'essai plutôt que d'y aller : un report d'une semaine coûte moins qu'une FAT à refaire ou qu'une reprise sur site.
 
+> **Leçon retenue.** Une signature de FAT engage sur ce que le témoin pouvait voir : un témoin sans compétence sur une technologie laisse passer ce que personne n'a commandé.
+>
+> **À relier à :** [Platine repercée au chantier : 26 photos de contrôles, de l'usine à la mise sous tension](/blog/reception-skids-cables-tableaux-ce-que-montrent-les-controles-terrain.html) ; [Câbles reçus conformes en usine, claqués sur site : ce que le PV d'essais ne couvre pas](/blog/cables-de-l-usine-au-poteau-reception-expedition-risques.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## Références
 
 - IEC 62381, *Automation systems in the process industry — Factory acceptance test (FAT), site acceptance test (SAT), and site integration test (SIT)*.

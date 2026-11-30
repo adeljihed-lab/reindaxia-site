@@ -94,6 +94,10 @@ Pour le maître d'ouvrage, l'essentiel se prépare dans le dossier d'appel d'off
 
 Pour l'entreprise, le travail commence à la lecture du dossier : poser ses questions avant la date limite, lancer les garanties dès l'attribution, soumettre des documents complets, tenir le registre des soumissions et notifier chaque retard de réponse ou chaque exigence nouvelle dans le délai contractuel. Une réclamation pour retard de paiement ou pour exigence nouvelle sans ces traces écrites a peu de chances d'aboutir.
 
+> **Leçon retenue.** Les mois perdus sur un marché d'infrastructures se perdent loin du chantier : mise en vigueur, revue des études, paiements, interfaces.
+>
+> **À relier à :** [Marchés publics en Tunisie : les étapes du décret 2014-1039 où l'on perd des semaines](/blog/marches-publics-tunisie-du-besoin-a-la-cloture.html) ; [Variation FIDIC et avenant public : deux horloges à caler avant d'instruire les travaux](/blog/variations-fidic-avenants-marches-publics-commissions-de-controle.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## Références
 
 - Décret n° 2014-1039 du 13 mars 2014 portant réglementation des marchés publics (Tunisie), et ses textes d'application.

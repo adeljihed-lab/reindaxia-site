@@ -94,6 +94,10 @@ To test whether these rules hold, we recommend a monthly walk-through by the are
 
 The handover line is the quickest test. Ask the night shift supervisor, at the start of the shift and without notice, to list what is under permit, what is isolated and what is bypassed in the area. Then compare the answer with the three registers and with the plant. If the supervisor needs more than a few minutes, or the three sources disagree, the barrier is not working as designed, however complete the procedures look.
 
+> **Lesson learned.** Permit, isolation and override registers fail together, so they must be read together, at every handover.
+>
+> **Related stories:** [Modifications et dérogations : la vanne « sans importance » qui demande une analyse](/blog/gestion-des-modifications-derogations-regles-techniques.html); [Mechanical completion: why the certificate curve stays flat when construction is done](/blog/mechanical-completion-securiser-avancement-et-securite.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+
 ## References
 
 - The Hon. Lord Cullen (1990). *The Public Inquiry into the Piper Alpha Disaster*. HMSO.
