@@ -1,0 +1,29 @@
+---
+layout: null
+---
+# Reindaxia Engineering & Advising
+
+> Cabinet d'ingénierie et de conseil créé en 2021 à La Soukra (Ariana, Tunisie). Qualité, inspection et HSE des projets industriels, pour les maîtres d'ouvrage, les entrepreneurs et les industriels de l'énergie, du pétrole et du gaz, de l'industrie et des infrastructures, en Tunisie, en Afrique du Nord et chez les fournisseurs à l'étranger. Reindaxia ne délivre pas de certificats et ne réalise pas d'inspections réglementaires.
+
+Contact : contact@reindaxia.tn, WhatsApp +216 99 771 875. Langues : français, anglais.
+
+## Prestations
+
+- [Expertise et assistance qualité](https://www.reindaxia.tn/expertise-qualite.html): surveillance qualité des travaux, plans qualité, analyse de défaillance
+- [Inspection et réception des équipements](https://www.reindaxia.tn/inspection-reception.html): FAT, SAT, surveillance de fabrication, inspection avant expédition
+- [Mechanical completion](https://www.reindaxia.tn/mechanical-completion.html): vérification des systèmes, réserves, dossiers de remise
+- [HSE et environnement](https://www.reindaxia.tn/hse-environnement.html): plans HSE, PGES de chantier, ATEX
+- [Systèmes de management](https://www.reindaxia.tn/systemes-management.html): ISO 9001, 14001, 45001, transition ISO 9001:2026, API Q2
+- [Audits](https://www.reindaxia.tn/audits.html): audits fournisseurs, audits de projet, audits internes, audits à blanc
+- [Projets et contrats](https://www.reindaxia.tn/projets-contrats.html): contrôle de projet, marchés publics tunisiens, contrats FIDIC
+- [Formations](https://www.reindaxia.tn/formations.html): huit programmes intra-entreprise de deux à trois jours
+
+## Articles
+
+{% for post in site.posts %}- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description }}
+{% endfor %}
+## Optional
+
+- [English version](https://www.reindaxia.tn/en.html)
+- [Le cabinet](https://www.reindaxia.tn/cabinet.html)
+- [Contact](https://www.reindaxia.tn/contact.html)
