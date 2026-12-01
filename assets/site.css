@@ -576,3 +576,8 @@ ul.avoid li{margin:8px 0}
 .about-rules h3{margin:0 0 4px;font-size:1rem}
 .about-rules p{margin:0;font-size:.93rem}
 @media (max-width:860px){.grp-grid,.about-grid{grid-template-columns:1fr}}
+
+/* Fiches de mission et liens de référence */
+.block > h3[id^="ref-"] { margin-top: 26px; font-size: 1.15rem; }
+.block > h3[id^="ref-"]:first-of-type { margin-top: 6px; }
+.ref-link { font-size: .95rem; color: var(--steel); }
