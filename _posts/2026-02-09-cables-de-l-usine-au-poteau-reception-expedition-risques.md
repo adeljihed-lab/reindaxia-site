@@ -67,6 +67,8 @@ Un protocole d'essais approuvé par toutes les parties un mois avant la campagne
 
 Citer l'article et non la seule norme évite les discussions sur la méthode d'essai le jour J. Lors d'une réception de câbles HTA, le laboratoire du fabricant proposait de mesurer les décharges partielles à une tension inférieure à celle de la norme, « comme d'habitude » ; le protocole citait l'article et la discussion a duré cinq minutes. Le taux de prélèvement et la règle de tirage doivent être écrits, et c'est l'acheteur qui tire les tourets. Les formulaires vierges de procès-verbal sont annexés.
 
+Les câbles solaires en courant continu d'une centrale photovoltaïque ont leurs propres normes de produit, EN 50618 et IEC 62930 : le protocole les cite de la même façon, article par article.
+
 Un protocole d'essais ne contient en général aucune ligne sur l'emballage, le chargement ou l'état des tourets. Nous traitons ces points dans une inspection avant expédition distincte, avec ses formulaires et ses photos datées.
 
 ## Six étapes, six familles de risques

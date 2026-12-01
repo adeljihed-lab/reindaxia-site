@@ -73,6 +73,8 @@ Dans les deux cas, la vérification aurait pris quelques heures sur le banc, con
 - un essai de communication avec une maquette ou un simulateur du système de supervision, dans le protocole retenu pour le projet (IEC 61850, Modbus ou autre) ;
 - un essai fonctionnel de chaque séquence de régulation, sur des scénarios écrits à l'avance et joints à la procédure.
 
+La règle vaut aussi pour les onduleurs d'une centrale solaire et pour le système de gestion d'un conteneur de batteries : leur dialogue avec le contrôleur de la centrale se vérifie en usine, sur maquette, et non le jour de la mise sous tension.
+
 ### Les écarts consignés le jour même
 
 Chaque écart est noté au moment où il est constaté, avec photo et référence de l'essai, puis passé en revue avec le fournisseur avant la fin de la journée. Un écart signalé de mémoire après le départ de l'usine se discute sans photo ni référence d'essai, et le fournisseur a alors beau jeu de le contester.

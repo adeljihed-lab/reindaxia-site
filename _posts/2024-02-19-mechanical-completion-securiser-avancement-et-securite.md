@@ -20,6 +20,8 @@ Large plants are not accepted in one block. They are divided into **systems** (f
 
 **ITRs** (Inspection and Test Records) are the check sheets by item and discipline: a pump, a junction box, a cable, an instrument loop. A-ITRs record construction checks, B-ITRs pre-commissioning tests. A subsystem's MC dossier gathers these sheets, the piping test packs, the boundary drawings, the red-lined drawings and the list of open punch items.
 
+The same breakdown applies outside oil and gas. On a solar plant or a battery storage site, the inverter blocks, the transformer stations and the grid substation become subsystems, handed over in the order energisation requires.
+
 Mechanical completion does not require zero punch items. It requires that the open items do not prevent the next phase. The whole completion system rests on that sentence, and most disputes come from reading it differently.
 
 The breakdown itself matters more than it seems. On that plant, the owner's completion specification called for a far coarser breakdown than the one finally adopted. Every extra subsystem added a dossier and a set of signatures, and every boundary an interface to argue about. On a pumping station we handed over later, the opposite choice had been made: a single subsystem for the whole electrical building, so one unfinished feeder kept the lighting, the UPS and the control room out of commissioning for weeks. A subsystem should be small enough to be finished on its own and large enough to be tested on its own.
