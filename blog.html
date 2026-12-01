@@ -50,7 +50,7 @@ title: Blog
     <p class="post-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{% assign m = post.date | date: "%-m" | minus: 1 %}{{ post.date | date: "%-d" }} {{ site.data.mois[m] }} {{ post.date | date: "%Y" }}</time>{% if post.category %} · {{ post.category }}{% endif %}{% if post.lang == "en" %} · EN{% endif %}</p>
     <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
     <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 220 }}</p>
-    <a class="more" href="{{ post.url | relative_url }}">{% if post.lang == "en" %}Read the article →{% else %}Lire l’article →{% endif %}</a>
+    <a class="more" href="{{ post.url | relative_url }}">{% if post.lang == "en" %}Read the article{% else %}Lire l’article{% endif %}</a>
   </article>
 {% endfor %}
 </div>
