@@ -9,14 +9,20 @@ Contact : contact@reindaxia.tn, WhatsApp +216 99 771 875. Langues : français, a
 
 ## Prestations
 
-- [Expertise et assistance qualité](https://www.reindaxia.tn/expertise-qualite.html): surveillance qualité des travaux, plans qualité, analyse de défaillance
-- [Inspection et réception des équipements](https://www.reindaxia.tn/inspection-reception.html): FAT, SAT, surveillance de fabrication, inspection avant expédition
-- [Mechanical completion](https://www.reindaxia.tn/mechanical-completion.html): vérification des systèmes, réserves, dossiers de remise
+- [Inspection et réception des équipements](https://www.reindaxia.tn/inspection-reception.html): FAT, SAT, surveillance de fabrication, inspection avant expédition, expediting ; skids, appareils à pression, transformateurs, onduleurs, câbles
+- [Assurance qualité de projet](https://www.reindaxia.tn/expertise-qualite.html): revue des plans qualité et des ITP du contractant, surveillance par campagnes fondée sur le risque, vérification des preuves avant jalon, audit qualité de projet, avis technique et analyse de défaillance
+- [Mechanical completion](https://www.reindaxia.tn/mechanical-completion.html): systémisation, réserves, dossiers d'achèvement, supervision de la mise en service, dossiers de remise
 - [HSE et environnement](https://www.reindaxia.tn/hse-environnement.html): plans HSE, PGES de chantier, ATEX
-- [Systèmes de management](https://www.reindaxia.tn/systemes-management.html): ISO 9001, 14001, 45001, transition ISO 9001:2026, API Q2
-- [Audits](https://www.reindaxia.tn/audits.html): audits fournisseurs, audits de projet, audits internes, audits à blanc
+- [Systèmes de management, API et audits](https://www.reindaxia.tn/systemes-management.html): ISO 9001, 14001, 45001, transition ISO 9001:2026, API Q1 et API Q2 (diagnostic, mise en place, audit à blanc, transition à la troisième édition d'API Q2), audits fournisseurs, internes et à blanc
 - [Projets et contrats](https://www.reindaxia.tn/projets-contrats.html): contrôle de projet, marchés publics tunisiens, contrats FIDIC
 - [Formations](https://www.reindaxia.tn/formations.html): huit programmes intra-entreprise de deux à trois jours
+- [Références](https://www.reindaxia.tn/cabinet.html#references): quatre fiches de mission anonymisées
+
+## English pages
+
+- [Equipment inspection and acceptance](https://www.reindaxia.tn/en-equipment-inspection.html)
+- [Mechanical completion and commissioning](https://www.reindaxia.tn/en-mechanical-completion.html)
+- [Management systems, API Q1/Q2 and audits](https://www.reindaxia.tn/en-api-iso-audits.html)
 
 ## Articles
 
