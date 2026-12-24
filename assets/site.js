@@ -72,3 +72,12 @@
     mailFallback('');
   });
 })();
+/* Schémas des articles : ouverture en taille réelle */
+document.querySelectorAll('.post-body img[src$=".svg"]').forEach(function (img) {
+  var en = (document.documentElement.lang || '').slice(0, 2) === 'en';
+  var a = document.createElement('a');
+  a.href = img.getAttribute('src'); a.target = '_blank'; a.rel = 'noopener'; a.className = 'fig-zoom';
+  img.parentNode.insertBefore(a, img); a.appendChild(img);
+  var s = document.createElement('span'); s.className = 'fig-hint'; s.textContent = en ? 'Open full size' : 'Agrandir le schéma';
+  a.appendChild(s);
+});
