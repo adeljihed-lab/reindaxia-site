@@ -21,7 +21,7 @@ Enfin, personne ne vérifie l'efficacité sur le projet suivant. ISO 9001 demand
 
 ## La même mécanique, sur des chantiers très différents
 
-Chez les entreprises qui réalisent des projets d'électrification, la recommandation « désigner un spécialiste pour chaque réception en usine » revient souvent dans les bases, parfois à deux ans d'écart. Nous l'avons vue écrite après que des cellules livrées avec un paramétrage de protection non conforme avaient été reconfigurées sur site par un expert mandaté par l'entreprise, sans le fournisseur, ce qui a fait perdre la garantie. Entre cette fiche et la suivante, aucune procédure d'achat n'avait rendu la présence d'un spécialiste obligatoire aux réceptions en usine des équipements critiques. La règle utile tient en une ligne du plan de réception : pour chaque équipement critique, le nom d'un spécialiste et la liste des réglages à vérifier en usine.
+Chez les entreprises qui réalisent des projets d'électrification, la recommandation « désigner un spécialiste pour chaque réception en usine » revient souvent dans les bases, parfois à deux ans d'écart. Nous l'avons vue écrite après que des cellules livrées avec un paramétrage de protection non conforme avaient été reconfigurées sur site par un expert mandaté par l'entreprise, sans le fournisseur, ce qui a fait perdre la garantie. Entre cette fiche et la suivante, aucune procédure d'achat n'avait rendu la présence d'un spécialiste obligatoire aux réceptions en usine des équipements critiques. Une ligne du plan de réception aurait suffi : pour chaque équipement critique, le nom d'un spécialiste et la liste des réglages à vérifier en usine.
 
 Sur un chantier de bâtiment industriel, un dallage coulé par forte chaleur sans cure a fissuré en quelques semaines. La cure par temps chaud est une exigence d'EN 13670, et la fiche d'un projet précédent de la même entreprise la rappelait déjà. Personne qui le savait n'était présent au coulage, et aucun point d'arrêt de l'ITP génie civil n'obligeait à le faire venir. Un point d'arrêt « conditions de bétonnage et moyens de cure » avant chaque coulage de grande surface coûte une signature.
 
@@ -38,8 +38,8 @@ Dans chacune de ces situations, la connaissance existait, dans l'entreprise ou d
 | Génie civil | Points d'arrêt de l'ITP génie civil | Fiches de bétonnage signées avant chaque coulage |
 | Conception et préservation | Note de conception, procédure de préservation | Lignes vidangées et séchées à chaque arrêt |
 
-![Regrouper les leçons](/assets/blog/km-regrouper-les-lecons.svg)
-*Figure 1. Des écarts sans lien apparent, une seule famille de causes, un seul document à modifier.*
+![Tableau croisé de cinq écarts et cinq documents](/assets/blog/km-regrouper-les-lecons.svg)
+*Figure 1. Les cas décrits plus haut, croisés avec le document où le contrôle manquait.*
 
 ## Ce que demandent les référentiels
 
@@ -51,8 +51,8 @@ La huitième édition du *PMBOK Guide* (2025) rattache le processus « Gérer le
 
 Côté santé et sécurité, ISO 45001:2018 impose de prendre en compte les événements indésirables passés notables, internes ou externes, dans l'identification des dangers (6.1.2.1 c). Le cadre de système de management opérationnel de l'IOGP (rapport 510) et le guide HSG65 du HSE britannique placent l'apprentissage dans la boucle de vérification. Les accidents majeurs rappellent l'enjeu : à Longford, en 1998, l'équipe d'ingénieurs expérimentés avait été déplacée au siège quelques années plus tôt ; à Texas City, en 2005, des rejets antérieurs du même évent atmosphérique n'avaient pas conduit à modifier l'installation. Trevor Kletz l'avait écrit dès 1993 : les organisations n'ont pas de mémoire, seules les personnes en ont.
 
-![Cycle d'une leçon apprise](/assets/blog/km-cycle-lecon-apprise.svg)
-*Figure 2. Le cycle complet d'une leçon apprise, et l'endroit où il se casse le plus souvent : entre la fiche écrite et le document modifié.*
+![Plan d'inspection avant et après l'ajout d'une ligne en rouge](/assets/blog/km-cycle-lecon-apprise.svg)
+*Figure 2. Le même extrait de plan d'inspection avant et après la leçon.*
 
 ## Un circuit qui transforme la fiche en contrôle
 
@@ -82,15 +82,13 @@ Pour piloter l'ensemble, nous suivons quelques indicateurs : la part des leçons
 
 Certains maîtres d'ouvrage industriels appliquent le même circuit de façon plus directe. Avant la mise en service d'une nouvelle unité, ils rassemblent dans un registre les modes de défaillance connus des unités précédentes, classés par domaine de réussite : étanchéité, propreté, essais sur site, préparation de l'exploitation, instrumentation, mécanique statique et tournante, électricité, procédé, génie civil, HSSE, planning, interfaces. Chaque ligne associe une cause racine observée ailleurs, l'action qui l'évite, le document du projet qui la porte et un responsable nommé, choisi dans l'équipe du maître d'ouvrage, qui rend compte de son état à chaque revue. Le registre affecte chaque leçon à un document et à une personne, au lieu de l'archiver.
 
-Deux lignes types montrent ce que cela donne. Sous « propreté », la cause « nettoyage d'atelier inefficace » renvoie à une matrice de nettoyage par circuit, avec la méthode, le fluide et un critère d'acceptation écrit, intégrée à la procédure de FAT et au plan d'inspection ; le responsable vérifie que la matrice existe avant la première réception en usine, pas au premier filtre colmaté. Sous « préparation de l'exploitation », la cause « garniture remplie du mauvais fluide » renvoie à une liste des fluides de barrage du projet et à une ligne dans les check-lists de complétion mécanique ; la cause « pièces de rechange absentes au démarrage » renvoie à une liste de rechanges de mise en service établie avec les délais d'approvisionnement et enregistrée dans la GMAO avant la remise.
+Deux lignes types montrent ce que cela donne. Sous « propreté », la cause « nettoyage d'atelier inefficace » renvoie à une matrice de nettoyage par circuit, avec la méthode, le fluide et un critère d'acceptation écrit, intégrée à la procédure de FAT et au plan d'inspection ; le responsable vérifie que la matrice existe avant la première réception en usine, pas au premier filtre colmaté. Sous « préparation de l'exploitation », la cause « garniture remplie du mauvais fluide » renvoie à une liste des fluides de barrage du projet et à une ligne dans les check-lists d'achèvement mécanique ; la cause « pièces de rechange absentes au démarrage » renvoie à une liste de rechanges de mise en service établie avec les délais d'approvisionnement et enregistrée dans la GMAO avant la remise.
 
 ## Au lancement du prochain projet
 
 Pour un projet de réseau électrique, quatre familles couvrent l'essentiel des leçons évoquées ici : emballage et réception des matériels, réceptions en usine, mise à la terre et limites de sous-systèmes, bétonnage des massifs et dallages. Avant d'émettre la première commande, vérifiez que chacune a une ligne dans la spécification d'achat, l'ITP ou la check-list de réception du nouveau projet, avec un nom en face. Si l'une manque, la base de leçons de votre entreprise contient déjà la fiche qui décrira l'incident.
 
-> **Leçon retenue.** Une leçon n'est apprise que lorsqu'elle est devenue une ligne d'ITP, de spécification d'achat ou de check-list, avec un nom en face.
->
-> **À relier à :** [Câbles reçus conformes en usine, claqués sur site : ce que le PV d'essais ne couvre pas](/blog/cables-de-l-usine-au-poteau-reception-expedition-risques.html) ; [Massifs en béton menacés de démolition : reprendre la maîtrise avec ISO 10005 et Six Sigma](/blog/qualite-construction-iso-10005-six-sigma-pmbok-beton.html) ; [FAT : ce que l'acheteur doit avoir vérifié avant de signer la note de libération](/blog/preparer-un-essai-de-reception-en-usine-fat.html).
+À lire aussi : [Câbles reçus conformes en usine, claqués sur site : ce que le PV d'essais ne couvre pas](/blog/cables-de-l-usine-au-poteau-reception-expedition-risques.html) ; [Massifs en béton menacés de démolition : reprendre la maîtrise avec ISO 10005 et Six Sigma](/blog/qualite-construction-iso-10005-six-sigma-pmbok-beton.html) ; [FAT : ce que l'acheteur doit avoir vérifié avant de signer la note de libération](/blog/preparer-un-essai-de-reception-en-usine-fat.html).
 
 ## Références
 
@@ -108,4 +106,4 @@ Pour un projet de réseau électrique, quatre familles couvrent l'essentiel des 
 
 ---
 
-Reindaxia aide les entreprises à transformer leurs retours d'expérience en pratiques : analyse de causes, mise à jour des procédures et des plans de contrôle, audits internes, accompagnement de terrain par des ingénieurs expérimentés. [Parlons de votre projet](/contact.html?besoin=projet).
+Reindaxia reprend vos fiches de retour d'expérience, regroupe les causes et modifie avec vous les plans de contrôle et les check-lists concernés. [Nous écrire](/contact.html?besoin=projet).

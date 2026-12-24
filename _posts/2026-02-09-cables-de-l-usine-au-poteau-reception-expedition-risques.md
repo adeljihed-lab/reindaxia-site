@@ -15,12 +15,12 @@ Une réception de câbles en usine s'appuie sur trois familles d'essais définie
 
 Les **essais individuels** (*routine tests*) portent sur chaque longueur fabriquée : résistance des âmes, essai de tension et, pour la moyenne tension, mesure des décharges partielles. Pour un câble HTA, chaque touret subit une tension alternative de 3,5 U₀ pendant cinq minutes, puis un contrôle d'absence de décharges partielles détectables à 1,73 U₀, conformément à IEC 60502-2.
 
-Les **essais sur prélèvement** (*sample tests*) portent sur une fraction de la production : dimensions, épaisseurs, essais mécaniques et thermiques des matériaux. C'est l'essentiel de ce que l'acheteur témoigne. Sur un câble aérien BT, les valeurs sont souvent confortables : résistance linéique autour de 0,43 Ω/km pour un maximum de 0,443 Ω/km, épaisseur d'isolant entre 1,83 et 1,89 mm pour 1,80 mm spécifiés.
+Les **essais sur prélèvement** (*sample tests*) portent sur une fraction de la production : dimensions, épaisseurs, essais mécaniques et thermiques des matériaux. Ce sont surtout ces essais auxquels l'acheteur assiste. Sur un câble aérien BT, les valeurs sont souvent confortables : résistance linéique autour de 0,43 Ω/km pour un maximum de 0,443 Ω/km, épaisseur d'isolant entre 1,83 et 1,89 mm pour 1,80 mm spécifiés.
 
 ![Étuve d'allongement à chaud avec éprouvettes d'isolant chargées](/assets/blog/terrain-cable-essai-hot-set.jpg)
-*Essai d'allongement à chaud (hot set) témoigné en usine : éprouvettes d'isolant réticulé sous charge dans l'étuve, ici à 200 °C. L'allongement sous charge et l'allongement rémanent après refroidissement indiquent si la réticulation est complète.*
+*Essai d'allongement à chaud (hot set) en usine : éprouvettes d'isolant réticulé sous charge dans l'étuve, ici à 200 °C. L'allongement sous charge et l'allongement rémanent après refroidissement indiquent si la réticulation est complète.*
 
-Les **essais de type** qualifient une conception une fois pour toutes. On ne les refait pas à chaque commande. On vérifie que les certificats existent, qu'ils sont récents et qu'ils couvrent la construction livrée. Chez un fabricant de câbles BT, nous avons vu des certificats de type valides pour une gaine PVC alors que la commande portait sur une gaine sans halogène : la construction livrée n'était pas celle qualifiée. La règle est simple : comparer la fiche de construction du certificat à la fiche de construction de la commande, ligne à ligne.
+Les **essais de type** qualifient une conception une fois pour toutes. On ne les refait pas à chaque commande. On vérifie que les certificats existent, qu'ils sont récents et qu'ils couvrent la construction livrée. Chez un fabricant de câbles BT, nous avons vu des certificats de type valides pour une gaine PVC alors que la commande portait sur une gaine sans halogène : la construction livrée n'était pas celle qualifiée. Il faut donc comparer la fiche de construction du certificat à la fiche de construction de la commande, ligne à ligne.
 
 Le procès-verbal atteste donc la conformité de la fabrication au jour des essais. Il ne dit rien du chargement, de la traversée, du port, de la route, du stockage, du déroulage, de la pose ni des conditions de charge.
 
@@ -84,8 +84,8 @@ Entre l'extrudeuse et la mise en charge, un câble change plusieurs fois de main
 | **Stockage** | Tourets roulés dans le mauvais sens, posés à plat, au soleil, sur sol meuble | Stockage debout sur sol stable, cales, rotation dans le sens indiqué, extrémités obturées, inventaire par numéro de touret |
 | **Pose et mise en service** | Rayon de courbure, traction excessive, frottements ; terminaisons desserrées ; surcharge, déséquilibre | Contrôle visuel des premières spires, mesure d'isolement avant et après pose, respect des efforts de tirage, couple de serrage des terminaisons, équilibrage des charges, réglage des protections |
 
-![Parcours d'un câble en six étapes](/assets/blog/cables-parcours-six-etapes.svg)
-*Figure 5. Les six étapes du parcours d'un câble, de l'extrudeuse à la mise en service, et les vérifications associées.*
+![Étiquette de touret avec six cases à signer](/assets/blog/cables-parcours-six-etapes.svg)
+*Figure 5. Les six étapes du tableau, sous la forme d'une étiquette qui suivrait le touret.*
 
 Quatre de ces étapes méritent un point d'arrêt formel.
 
@@ -107,9 +107,7 @@ Après un incident, la traçabilité décide de l'issue. Pour chaque touret : nu
 
 Pour le prochain approvisionnement, nous recommandons d'ajouter au marché trois documents qui manquent dans la plupart des consultations de câbles : une clause d'emballage avec contrôle avant expédition, un modèle de procès-verbal de réception contradictoire, et une note de calcul de courant admissible établie avec les températures et le mode de pose réels du site.
 
-> **Leçon retenue.** Après un claquage, la traçabilité du touret décide de l'issue ; sans elle, la discussion dure plus longtemps que la réparation.
->
-> **À relier à :** [FAT : ce que l'acheteur doit avoir vérifié avant de signer la note de libération](/blog/preparer-un-essai-de-reception-en-usine-fat.html) ; [Platine repercée au chantier : 26 photos de contrôles, de l'usine à la mise sous tension](/blog/reception-skids-cables-tableaux-ce-que-montrent-les-controles-terrain.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+À lire aussi : [FAT : ce que l'acheteur doit avoir vérifié avant de signer la note de libération](/blog/preparer-un-essai-de-reception-en-usine-fat.html) ; [Platine repercée au chantier : 26 photos de contrôles, de l'usine à la mise sous tension](/blog/reception-skids-cables-tableaux-ce-que-montrent-les-controles-terrain.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## Références
 
@@ -125,4 +123,4 @@ Pour le prochain approvisionnement, nous recommandons d'ajouter au marché trois
 
 ---
 
-Reindaxia témoigne les essais de réception en usine pour le compte des acheteurs, rédige les plans d'inspection avant expédition et organise la réception des matériels à l'arrivée sur chantier. [Parlons de vos approvisionnements](/contact.html?besoin=inspection).
+Reindaxia assiste aux essais de réception chez le câblier, inspecte les tourets avant expédition et organise le contrôle à l'arrivée. [Annoncer une réception](/contact.html?besoin=inspection).

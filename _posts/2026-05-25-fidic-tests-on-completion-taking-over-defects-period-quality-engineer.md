@@ -50,7 +50,7 @@ The documentary conditions were introduced in 2017, and in our experience they a
 
 ### Application and certificate
 
-The contractor may apply by notice **no more than 14 days** before it expects the works to be complete. The Engineer then has **28 days** to issue the certificate, stating the Date of Completion and listing minor outstanding work and defects, or to reject the application with reasons. If the Engineer does neither and the conditions are met, the certificate is deemed issued on the fourteenth day after the application.
+The contractor may apply by notice **no more than 14 days** before it expects the works to be complete. The Engineer then has **28 days** to issue the certificate, stating the Date of Completion and listing minor outstanding work and defects, or to reject the application with reasons. If the Engineer does neither and the conditions are met, the works are deemed completed on the fourteenth day after the Engineer receives the application, and the certificate is deemed issued.
 
 The phrase that matters most for quality limits the list: the outstanding work and defects must not **substantially affect the safe use** of the works for their intended purpose. An item that prevents safe use is a reason to reject the application, and has no place on the list.
 
@@ -82,8 +82,8 @@ If the employer prevents the tests for more than 14 days, Sub-Clause 10.3 deems 
 
 After a failed retest (9.3), Sub-Clause 9.4 offers another retest, rejection of the works or of a Section, or a Taking-Over Certificate at the employer's request with a price reduction. That last option is the most used and the least documented; the reduction should rest on the measured shortfall, its effect on the employer and a stated valuation method.
 
-![Clauses 9 to 11 timeline](/assets/blog/fidic-9-11-timeline.svg)
-*Figure 1. From the test programme to the Performance Certificate, with the conditions for taking over.*
+![Vertical timeline from the Performance Certificate back to the test programme](/assets/blog/fidic-9-11-timeline.svg)
+*Figure 1. Clauses 9 to 11 read from the last certificate back to the first submission.*
 
 ## Before any of that: Sub-Clause 4.9
 
@@ -91,8 +91,8 @@ Sub-Clause 4.9, new in 2017, is where all the evidence above starts. The contrac
 
 On an industrial building, the compliance verification records of the first Section took months to assemble after the works were finished: certificates filed by purchase order, laboratory results held by a subcontractor, hold points released by telephone. The remedy is to build the records as the works progress: an ITP for each work type that reconciles hold, witness and review points with inspection notices under Sub-Clause 7.3 and the Engineer's 72-hour notice under 7.4, traceability on each record, non-conformities handled through 7.5, and a monthly report on the completeness of the records.
 
-![QM System and ITP](/assets/blog/fidic-4-9-qm-itp.svg)
-*Figure 2. Sub-Clause 4.9 dates and an illustrative ITP extract with hold, witness and review points.*
+![Inspection and test plan form with two stamped hold points](/assets/blog/fidic-4-9-qm-itp.svg)
+*Figure 2. Sample ITP extract for foundations, with the Sub-Clause 4.9 dates below.*
 
 ## Tunisian public contracts: provisional and final acceptance
 
@@ -111,9 +111,7 @@ Tunisian public works contracts use *réception provisoire* and *réception déf
 
 Scheduled three months before expiry, the close-out review leaves time to agree attribution on the remaining defects, to give the notices an extension under 11.3 requires, and to answer a letter like the one on the employer's desk with a dated list of what remains.
 
-> **Lesson learned.** The Performance Certificate is won at taking over: the list signed that day follows the project for a year.
->
-> **Related stories:** [Mechanical completion: why the certificate curve stays flat when construction is done](/blog/mechanical-completion-securiser-avancement-et-securite.html); [Plan qualité EPC refusé : pourquoi, et comment le faire accepter au premier tour](/blog/plan-qualite-projet-aligne-sur-le-contrat.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+Related reading: [Mechanical completion: why the certificate curve stays flat when construction is done](/blog/mechanical-completion-securiser-avancement-et-securite.html); [Plan qualité EPC refusé : pourquoi, et comment le faire accepter au premier tour](/blog/plan-qualite-projet-aligne-sur-le-contrat.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## References
 
@@ -126,4 +124,4 @@ Scheduled three months before expiry, the close-out review leaves time to agree 
 
 ---
 
-Reindaxia prepares test programmes, manages taking-over documentation and runs defects registers for employers and contractors on FIDIC projects. [Talk to us](/en.html#contact).
+Reindaxia prepares test programmes and taking-over files, and keeps the defects register until the Performance Certificate. [Describe your project](/en.html#contact).

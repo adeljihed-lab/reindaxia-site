@@ -5,7 +5,7 @@ category: Qualité
 keywords: [qualité construction, ISO 10005, plan qualité, ISO 9001, Six Sigma, DMAIC, Lean, SIPOC, CTQ, AMDEC, FMEA, capabilité, Cpk, carte de contrôle, maîtrise statistique des procédés, coût de la qualité, PMBOK 8e édition, Manage Quality Assurance, béton, EN 206, EN 13670, EN 12390, résistance caractéristique, éprouvettes, vibration, ségrégation, nids de cailloux, massifs de fondation, poteaux, lignes électriques, non-conformité, contrôle qualité, Tunisie, Afrique]
 ---
 
-La lettre du maître d'œuvre tient en une page. Après plusieurs visites inopinées sur un chantier de ligne moyenne tension, il annonce des contrôles au scléromètre sur les massifs de fondation des poteaux, et la démolition de ceux dont le béton serait jugé insuffisant. Ses constats : pas de vibreur alors que le béton est gâché à la main sur tôle ; partie hors sol des massifs coulée en différé, au lieu de l'être en continuité avec la partie enterrée ; aucune éprouvette ; aucun essai de convenance alors que la carrière a changé ; des équipes et du matériel insuffisants.
+La lettre du maître d'œuvre fait une page. Après plusieurs visites inopinées sur un chantier de ligne moyenne tension, il annonce des contrôles au scléromètre sur les massifs de fondation des poteaux, et la démolition de ceux dont le béton serait jugé insuffisant. Ses constats : pas de vibreur alors que le béton est gâché à la main sur tôle ; partie hors sol des massifs coulée en différé, au lieu de l'être en continuité avec la partie enterrée ; aucune éprouvette ; aucun essai de convenance alors que la carrière a changé ; des équipes et du matériel insuffisants.
 
 L'entreprise doit répondre, et vite. Elle ne sait pas ce que vaut le béton déjà coulé, puisqu'elle ne l'a jamais mesuré. Elle ne peut pas promettre que la suite sera meilleure sans dire ce qui va changer. Nous avons vu la même lettre, à quelques mots près, sur des réservoirs d'eau, des dallages industriels et des massifs de pylônes. Les outils de la qualité servent le plus dans cette situation, à condition de les appliquer à un processus concret plutôt qu'au système en général.
 
@@ -25,7 +25,7 @@ Le **SIPOC** (fournisseurs, entrées, processus, sorties, clients) oblige à reg
 |---|---|---|---|---|
 | Carrière, cimenterie, fournisseur d'acier, topographe | Granulats, ciment, eau, adjuvants, armatures ou ancrages, implantation | Fouille, coffrage, ferraillage, fabrication du béton, mise en place, vibration, coulage hors sol, cure, décoffrage | Massif conforme et tracé, éprouvettes, fiche de bétonnage | Équipe de levage des poteaux, maître d'œuvre, exploitant du réseau |
 
-La faiblesse saute aux yeux : la carrière a changé, donc une entrée critique a changé, et rien dans le processus ne l'a détecté. Le cas n'est pas propre aux lignes. Sur un bâtiment industriel approvisionné en béton prêt à l'emploi, la centrale avait changé de source de sable en cours de chantier sans prévenir ; la dérive s'est vue sur les éprouvettes à 28 jours, trop tard pour les deux planchers déjà coulés. Un changement de fournisseur ou de provenance doit être un événement déclaré, qui déclenche des essais avant usage.
+La carrière a changé, donc une entrée critique a changé, et rien dans le processus ne l'a détecté. Le cas n'est pas propre aux lignes. Sur un bâtiment industriel approvisionné en béton prêt à l'emploi, la centrale avait changé de source de sable en cours de chantier sans prévenir ; la dérive s'est vue sur les éprouvettes à 28 jours, trop tard pour les deux planchers déjà coulés. Un changement de fournisseur ou de provenance doit être un événement déclaré, qui déclenche des essais avant usage.
 
 L'**AMDEC** (analyse des modes de défaillance, de leurs effets et de leur criticité) range ensuite les risques. Une version simplifiée, construite en une réunion avec les chefs d'équipe, l'ingénieur travaux et le responsable qualité, suffit :
 
@@ -54,7 +54,7 @@ Le point de départ est la liste des **caractéristiques critiques pour la quali
 | Géométrie | Dimensions, verticalité, implantation | Mesure, piquetage contradictoire |
 | Enrobage et durabilité | Enrobage des armatures ou des ancrages, cure | Contrôle avant coulage, consigne de cure |
 
-Sur le chantier de ligne, la première ligne du tableau n'avait aucune méthode de vérification. À partir de cette table, le plan qualité du processus de bétonnage tient en quelques pages :
+Sur le chantier de ligne, la première ligne du tableau n'avait aucune méthode de vérification. À partir de cette table, le plan qualité du processus de bétonnage fait quelques pages :
 
 - **les responsabilités** : qui valide la formulation, qui autorise un coulage, qui prélève les éprouvettes, qui libère un massif ;
 - **les achats** : carrière et cimenterie qualifiées, et une règle écrite selon laquelle tout changement de provenance déclenche de nouveaux essais de convenance ;
@@ -76,8 +76,8 @@ Avec ces valeurs, environ 0,4 % des résultats passent sous 25 MPa, et le critè
 
 Pour l'atteindre, il y a deux moyens. Augmenter la moyenne coûte du ciment sur chaque mètre cube. Réduire la dispersion demande de maîtriser le processus : dosage pondéral, eau mesurée, vibration systématique. Avec la même moyenne et un écart type ramené à 2 MPa, l'indice passe à environ 1,33. C'est la logique de Six Sigma appliquée au béton : réduire la variabilité plutôt que compenser par des marges.
 
-![Capabilité et DMAIC](/assets/blog/qualite-capabilite-dmaic.svg)
-*Figure 1. Même résistance moyenne, deux dispersions : réduire la variabilité améliore la capabilité sans ajouter de ciment ; à droite, les cinq phases DMAIC appliquées au béton.*
+![Deux histogrammes de résistance comparés à la limite de 25 MPa](/assets/blog/qualite-capabilite-dmaic.svg)
+*Figure 1. Même moyenne, deux dispersions. En rouge, la part des résultats sous 25 MPa.*
 
 Les **cartes de contrôle** suivent ensuite la stabilité dans le temps. Une série de résultats qui dérive, ou un point hors des limites de contrôle, signale un changement avant qu'il ne produise une non-conformité. Dans une unité de préfabrication, une carte tenue sur les résistances à 7 jours a fait repérer une baisse régulière sur trois semaines, attribuée à un silo de ciment entamé par l'humidité, avant qu'aucun résultat à 28 jours ne sorte des critères. Les limites de contrôle sont calculées sur le processus. Elles ne se confondent pas avec les limites de spécification, fixées par le contrat.
 
@@ -105,9 +105,7 @@ Le PMBOK reprend la distinction classique entre coûts de conformité (préventi
 
 La réponse qui a le plus de chances d'être acceptée contient trois pièces : un plan de reconnaissance du béton déjà coulé, avec une règle de décision massif par massif ; le plan qualité du processus de bétonnage, avec ses points d'arrêt et son plan de prélèvement ; la liste des moyens mobilisés avant le prochain coulage, vibreur de secours et moules compris. Le maître d'œuvre peut vérifier chacune à sa prochaine visite.
 
-> **Leçon retenue.** Un processus sans éprouvettes ni vibreur de secours produit du béton dont personne ne peut prouver la qualité : la mesure vient avant l'amélioration.
->
-> **À relier à :** [Plan qualité EPC refusé : pourquoi, et comment le faire accepter au premier tour](/blog/plan-qualite-projet-aligne-sur-le-contrat.html) ; [Fuites aux soudures d'un réseau inox 316L : avant de refaire les joints, lire les données](/blog/analyse-de-defaillance-fuites-inox-316l.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+À lire aussi : [Plan qualité EPC refusé : pourquoi, et comment le faire accepter au premier tour](/blog/plan-qualite-projet-aligne-sur-le-contrat.html) ; [Fuites aux soudures d'un réseau inox 316L : avant de refaire les joints, lire les données](/blog/analyse-de-defaillance-fuites-inox-316l.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## Références
 
@@ -127,4 +125,4 @@ La réponse qui a le plus de chances d'être acceptée contient trois pièces : 
 
 ---
 
-Reindaxia accompagne les entreprises et les maîtres d'ouvrage dans la maîtrise de la qualité des travaux : plans qualité, plans d'inspection et d'essais, analyse des processus, suivi statistique, surveillance de chantier et traitement des non-conformités. [Parlons de votre projet](/contact.html?besoin=qualite).
+Reindaxia écrit des plans qualité de bétonnage, suit les résultats d'éprouvettes et traite les non-conformités avec l'entreprise. [Décrire le chantier](/contact.html?besoin=qualite).

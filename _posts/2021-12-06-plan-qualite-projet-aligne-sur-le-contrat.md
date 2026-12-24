@@ -7,8 +7,6 @@ keywords: [plan qualité projet, project quality plan, PQP, plan de management d
 
 Un plan qualité refusé ne retarde pas seulement un document. Tant qu'il n'a pas son visa, les procédures projet attendent, les plans d'inspection et d'essais ne sont pas approuvés, et les premiers points d'arrêt chez les fournisseurs ne peuvent pas être convoqués dans les règles. Un aller-retour de revue prend facilement trois à quatre semaines. Deux tours, et la fabrication des équipements à long délai démarre sans cadre qualité accepté, juste au moment où le maître d'ouvrage commence à compter les jours.
 
-> **En bref.** Le motif de refus le plus courant est un plan rédigé à partir du manuel qualité de l'entreprise, sans lien visible avec les exigences du contrat. La parade est une matrice de conformité, soumise avec le plan, qui relie chaque exigence à une section, un outil et une preuve.
-
 ## Le motif de refus que nous lisons le plus souvent
 
 La scène se répète d'un projet à l'autre. Un entrepreneur soumet son plan qualité trois semaines après la signature : document soigné, politique qualité, organigramme, liste de procédures, références à ISO 9001. Le retour arrive avec le statut « refusé, à reprendre » et plusieurs dizaines de commentaires. Aucun ne conteste le système de l'entrepreneur. Tous posent la même question : où ce plan traite-t-il telle exigence de l'annexe qualité du contrat ? Réunions de pré-inspection chez les fournisseurs, calendrier des inspections, format des livrables constructeur, exigences réglementaires nationales, fin de montage et remise : tout figurait au contrat, rien dans le plan.
@@ -51,8 +49,8 @@ Chaque exigence est extraite dans un tableau, avec sa référence et la réponse
 
 La matrice se soumet **avec** le plan. Le réviseur vérifie en une heure ce qu'il mettrait une semaine à chercher dans le texte, et l'entrepreneur découvre lui-même ses oublis avant qu'on les lui signale. La dernière colonne compte le plus : une exigence sans enregistrement prévu ne pourra pas être démontrée lors d'un audit du maître d'ouvrage.
 
-![Fil du contrat aux preuves](/assets/blog/plan-qualite-fil-contrat.svg)
-*Figure 1. Chaque exigence du contrat reliée à une section du plan, un outil, un responsable et une preuve ; en bas, un extrait type de matrice de conformité.*
+![Clause de contrat surlignée, reliée à une ligne de matrice et à un rapport signé](/assets/blog/plan-qualite-fil-contrat.svg)
+*Figure 1. Une exigence du contrat suivie jusqu'à sa preuve : ici, l'évaluation des fournisseurs.*
 
 ## Un plan qui suit le déroulement du projet
 
@@ -81,7 +79,7 @@ Chaque engagement renvoie à son outil. « Les fournisseurs seront évalués » 
 
 ## Ce que la matrice protège aussi
 
-Un plan aligné obtient son visa plus vite, mais l'effet le plus utile vient plus tard. À chaque audit du maître d'ouvrage, la matrice relie l'exigence à la preuve. Une exigence ambiguë se discute pendant la revue du plan, des mois avant la réception, quand la discussion ne coûte rien. Et quand le maître d'ouvrage demande davantage que ce que le contrat prévoit, la matrice permet de l'identifier comme une modification, avec les conséquences contractuelles qui s'y attachent. Sur un projet de poste électrique, le maître d'ouvrage a demandé en cours de fabrication que chaque réception en usine soit témoignée par son propre inspecteur, et non sur rapports pour les équipements secondaires comme le prévoyait le contrat ; la matrice a permis de chiffrer les déplacements et de les faire reconnaître comme une modification. Sans elle, l'entrepreneur absorbe ces demandes une par une sans les voir passer.
+Un plan aligné obtient son visa plus vite, mais l'effet le plus utile vient plus tard. À chaque audit du maître d'ouvrage, la matrice relie l'exigence à la preuve. Une exigence ambiguë se discute pendant la revue du plan, des mois avant la réception, quand la discussion ne coûte rien. Et quand le maître d'ouvrage demande davantage que ce que le contrat prévoit, la matrice permet de l'identifier comme une modification, avec les conséquences contractuelles qui s'y attachent. Sur un projet de poste électrique, le maître d'ouvrage a demandé en cours de fabrication que chaque réception en usine se fasse en présence de son propre inspecteur, et non sur rapports pour les équipements secondaires comme le prévoyait le contrat ; la matrice a permis de chiffrer les déplacements et de les faire reconnaître comme une modification. Sans elle, l'entrepreneur absorbe ces demandes une par une sans les voir passer.
 
 ## Répondre aux commentaires
 
@@ -101,9 +99,7 @@ Nous passons chaque plan au crible de ces questions :
 
 Puis nous confions le plan à quelqu'un qui n'a pas participé à sa rédaction, le contrat ouvert à côté. Ce lecteur trouve en général, en une demi-journée, les exigences que l'équipe ne voyait plus.
 
-> **Leçon retenue.** Le plan qualité refusé l'est presque toujours pour la même raison : il décrit l'entreprise au lieu de répondre au contrat, exigence par exigence.
->
-> **À relier à :** [The Performance Certificate is won at taking over: FIDIC Clauses 9 to 11, read backwards](/blog/fidic-tests-on-completion-taking-over-defects-period-quality-engineer.html) ; [Massifs en béton menacés de démolition : reprendre la maîtrise avec ISO 10005 et Six Sigma](/blog/qualite-construction-iso-10005-six-sigma-pmbok-beton.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+À lire aussi : [The Performance Certificate is won at taking over: FIDIC Clauses 9 to 11, read backwards](/blog/fidic-tests-on-completion-taking-over-defects-period-quality-engineer.html) ; [Massifs en béton menacés de démolition : reprendre la maîtrise avec ISO 10005 et Six Sigma](/blog/qualite-construction-iso-10005-six-sigma-pmbok-beton.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## Références utiles
 
@@ -114,4 +110,4 @@ Puis nous confions le plan à quelqu'un qui n'a pas participé à sa rédaction,
 
 ---
 
-Reindaxia prépare et revoit les plans qualité et les plans de management de projet, construit les matrices de conformité contractuelle et accompagne les entrepreneurs jusqu'à leur acceptation par le maître d'ouvrage. [Parlons de votre contrat](/contact.html?besoin=projet).
+Un plan qualité vous est revenu refusé ? Envoyez-nous les commentaires et l'annexe qualité du contrat : nous construisons la matrice de conformité et reprenons le plan avec vous. [Nous écrire](/contact.html?besoin=projet).

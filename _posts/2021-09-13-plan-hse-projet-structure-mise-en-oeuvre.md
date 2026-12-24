@@ -41,7 +41,7 @@ Le registre fixe les autorisations à obtenir, les rejets admissibles, les fili�
 
 Nous vérifions deux choses : le registre est à jour, et chaque exigence a été évaluée sur le terrain. Sur un chantier industriel, la loi sur les déchets figurait bien au registre. Les déblais impropres partaient pourtant sans les autorisations de transport et de mise en dépôt exigées par le contrat, et la base vie fonctionnait sans attestation de prévention incendie. Le maître d'ouvrage l'a relevé par des fiches d'écart. Le texte était cité ; personne n'avait contrôlé son application.
 
-Le contrôle tient en une colonne de plus dans le registre : « preuve de conformité et date de la dernière vérification ».
+Il suffit d'ajouter une colonne au registre : « preuve de conformité et date de la dernière vérification ».
 
 ## Deuxième test : l'analyse des dangers descend-elle jusqu'à la tâche ?
 
@@ -90,9 +90,7 @@ Chaque incident, et surtout chaque presque-accident, appelle une enquête propor
 
 Pour un maître d'ouvrage, la décision se prend avant la mobilisation, quand le refus d'un plan ne coûte encore qu'un délai de réécriture. Nous recommandons d'écrire dans les pièces de consultation les cinq tests ci-dessus comme critères d'acceptation, d'exiger la réécriture avant l'accès au site de tout plan qui en échoue deux, et de fixer une revue du plan à chaque changement de phase : génie civil, montage, essais, mise en service. Un plan accepté en l'état au démarrage se corrige ensuite par fiches d'écart, sur un chantier déjà en cours.
 
-> **Leçon retenue.** Un plan HSE se refuse avant la mobilisation, quand le refus ne coûte qu'une réécriture ; après, chaque défaut se corrige sur un chantier en cours.
->
-> **À relier à :** [PGES de chantier : le document qui conditionne l'ordre de service de chaque site](/blog/pges-chantier-plan-gestion-environnementale-sociale.html) ; [Permit to work, isolation and overrides: why three registers must be read as one](/blog/permit-to-work-isolation-overrides-barriers.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+À lire aussi : [PGES de chantier : le document qui conditionne l'ordre de service de chaque site](/blog/pges-chantier-plan-gestion-environnementale-sociale.html) ; [Permit to work, isolation and overrides: why three registers must be read as one](/blog/permit-to-work-isolation-overrides-barriers.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## Références
 
@@ -106,4 +104,4 @@ Pour un maître d'ouvrage, la décision se prend avant la mobilisation, quand le
 
 ---
 
-Reindaxia aide les entreprises à rédiger des plans HSE adaptés à leurs projets, à construire leurs registres réglementaires et leurs analyses de risques, et à auditer leur application sur le terrain. [Parlons de votre projet](/contact.html?besoin=hse).
+Reindaxia rédige ou relit des plans HSE de projet, prépare le registre réglementaire et vérifie sur le chantier ce qui est appliqué. [Nous envoyer un plan à relire](/contact.html?besoin=hse).

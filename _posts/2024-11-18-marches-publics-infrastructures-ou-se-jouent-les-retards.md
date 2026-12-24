@@ -13,8 +13,8 @@ Ces retards ont un point commun : aucune des deux parties ne les maîtrise seule
 
 Un programme d'électrification rurale financé par un bailleur international a fait une chose rare : interroger ses entreprises titulaires, marché par marché, sur les étapes où elles avaient attendu le maître d'ouvrage, et pourquoi. Les réponses recoupent ce que nous voyons en assistance à maîtrise d'ouvrage comme aux côtés des entreprises, sur des lignes, des postes, des réseaux d'eau ou des bâtiments techniques : le temps se perd aux étapes où une partie attend l'autre, et personne ne tient le compte de cette attente.
 
-![Sept étapes de retard](/assets/blog/marches-publics-sept-etapes-retards.svg)
-*Figure 1. Les sept étapes où se forment les retards, de la passation au traitement des plaintes, et les dispositions qui réduisent le glissement.*
+![Flèches entre l'entreprise, le maître d'ouvrage et les tiers](/assets/blog/marches-publics-sept-etapes-retards.svg)
+*Figure 1. Qui l'entreprise attend, à chacune des étapes décrites dans cet article.*
 
 ## Avant l'ordre de service : quatre conditions qui ne dépendent pas du chantier
 
@@ -47,7 +47,7 @@ Dans un marché de fourniture et travaux, le chemin critique passe très souvent
 
 Pour chaque retard de validation, la question est d'où il vient : transmission tardive par l'entreprise, retour tardif du maître d'ouvrage, ou spécification nouvelle. Elle se pose en continu, pendant le marché, dans un registre des soumissions qui date chaque envoi et chaque retour. Sans ce registre, personne ne sait plus, six mois plus tard, à qui imputer un retard d'approvisionnement. Lors d'une revue de réclamation sur un marché de transformateurs, nous avons passé plus de temps à reconstituer les dates d'envoi des fiches techniques à partir de courriels qu'à examiner le fond ; le registre tenu dès le premier jour aurait réglé la question en une séance.
 
-Les dispositions contractuelles qui protègent le mieux sont simples à écrire :
+Les dispositions contractuelles à écrire :
 
 | Sujet | Ce que le marché doit fixer | Preuve à conserver |
 |---|---|---|
@@ -94,9 +94,7 @@ Pour le maître d'ouvrage, l'essentiel se prépare dans le dossier d'appel d'off
 
 Pour l'entreprise, le travail commence à la lecture du dossier : poser ses questions avant la date limite, lancer les garanties dès l'attribution, soumettre des documents complets, tenir le registre des soumissions et notifier chaque retard de réponse ou chaque exigence nouvelle dans le délai contractuel. Une réclamation pour retard de paiement ou pour exigence nouvelle sans ces traces écrites a peu de chances d'aboutir.
 
-> **Leçon retenue.** Les mois perdus sur un marché d'infrastructures se perdent loin du chantier : mise en vigueur, revue des études, paiements, interfaces.
->
-> **À relier à :** [Marchés publics en Tunisie : les étapes du décret 2014-1039 où l'on perd des semaines](/blog/marches-publics-tunisie-du-besoin-a-la-cloture.html) ; [Variation FIDIC et avenant public : deux horloges à caler avant d'instruire les travaux](/blog/variations-fidic-avenants-marches-publics-commissions-de-controle.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+À lire aussi : [Marchés publics en Tunisie : les étapes du décret 2014-1039 où l'on perd des semaines](/blog/marches-publics-tunisie-du-besoin-a-la-cloture.html) ; [Variation FIDIC et avenant public : faire avancer les deux dossiers avant les travaux](/blog/variations-fidic-avenants-marches-publics-commissions-de-controle.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## Références
 
@@ -108,4 +106,4 @@ Pour l'entreprise, le travail commence à la lecture du dossier : poser ses ques
 
 ---
 
-Reindaxia assiste les maîtres d'ouvrage et les entreprises dans la passation et l'exécution des marchés publics : préparation des dossiers d'appel d'offres, analyse des offres, suivi contractuel, gestion des modifications et des réclamations. [Parlons de votre marché](/contact.html?besoin=projet).
+Reindaxia prépare des dossiers d'appel d'offres, analyse les offres pour l'acheteur et suit les marchés en cours d'exécution. [Parler d'un marché](/contact.html?besoin=projet).

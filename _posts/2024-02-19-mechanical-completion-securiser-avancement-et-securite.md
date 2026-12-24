@@ -26,8 +26,8 @@ Mechanical completion does not require zero punch items. It requires that the op
 
 The breakdown itself matters more than it seems. On that plant, the owner's completion specification called for a far coarser breakdown than the one finally adopted. Every extra subsystem added a dossier and a set of signatures, and every boundary an interface to argue about. On a pumping station we handed over later, the opposite choice had been made: a single subsystem for the whole electrical building, so one unfinished feeder kept the lighting, the UPS and the control room out of commissioning for weeks. A subsystem should be small enough to be finished on its own and large enough to be tested on its own.
 
-![Mechanical completion milestones and punch categories](/assets/blog/mc-milestones-punch-categories.svg)
-*Figure 1. Milestones from construction to start-up, punch categories as gates for the next phase, and the dossier cycle.*
+![Construction curve and flat certificate curve](/assets/blog/mc-milestones-punch-categories.svg)
+*Figure 1. Construction progress and signed certificates, drawn on the same time axis. Illustrative curves.*
 
 ## Incomplete work is not a punch item
 
@@ -67,7 +67,7 @@ Earthing followed the same path. The earthing network was split into separate su
 
 Completion management systems are often judged heavy by site teams, and parallel spreadsheets appear. On the turnkey unit, the completion database was abandoned in favour of spreadsheets maintained by each discipline. Tags were missed, ITR status differed from one file to the next, and dossiers were compiled from lists that did not match the system breakdown. Rebuilding the data at the end took longer than keeping it up to date would have.
 
-The rule we apply is simple: every tag is in the database before its first inspection, every ITR is entered when it is signed, and the punch list is extracted from the database. Red-lines follow the same logic. They are kept on site as the work progresses, in one register, and nobody calls them "as-built" until the final drawings are issued. Red-lines are almost impossible to reconstruct after the crews have left.
+Our rule: every tag is in the database before its first inspection, every ITR is entered when it is signed, and the punch list is extracted from the database. Red-lines follow the same logic. They are kept on site as the work progresses, in one register, and nobody calls them "as-built" until the final drawings are issued. Red-lines are almost impossible to reconstruct after the crews have left.
 
 ## After the certificate: the weeks nobody owns
 
@@ -101,9 +101,7 @@ Measuring the dossier cycle shows a blockage weeks before it appears on the prog
 
 Five documents should be signed by both parties before any subsystem is offered for mechanical completion: the system and subsystem breakdown, the definition of incomplete work versus punch item, the punch categorisation matrix, the ITR set per equipment type, and the MC dossier content, including hazardous-area records and red-lines. The earthing strategy, the energisation procedure, the preservation register and the temporary-items list follow shortly after, before cable pulling and before the first switchboard is ready. Every requirement added after the first dossier is paid for again on every dossier already submitted.
 
-> **Lesson learned.** A flat certificate curve is set at contract stage: definitions, punch categories and ITRs agreed late cost months at the end.
->
-> **Related stories:** [Site changes on EPC projects: the small ones cost the most at mechanical completion](/blog/gestion-des-modifications-chantier-contrat-epc.html); [The Performance Certificate is won at taking over: FIDIC Clauses 9 to 11, read backwards](/blog/fidic-tests-on-completion-taking-over-defects-period-quality-engineer.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+Related reading: [Site changes on EPC projects: the small ones cost the most at mechanical completion](/blog/gestion-des-modifications-chantier-contrat-epc.html); [The Performance Certificate is won at taking over: FIDIC Clauses 9 to 11, read backwards](/blog/fidic-tests-on-completion-taking-over-defects-period-quality-engineer.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## References
 
@@ -116,4 +114,4 @@ Five documents should be signed by both parties before any subsystem is offered 
 
 ---
 
-Reindaxia organises and manages mechanical completion for owners and contractors: systemisation, punch categorisation matrices, dossier content, walkdowns and follow-up to certificate signature. [Talk to us](/en.html#contact).
+Reindaxia sets up systemisation, punch categories and dossier contents, then runs the walkdowns up to certificate signature. [Describe your project](/en.html#contact).

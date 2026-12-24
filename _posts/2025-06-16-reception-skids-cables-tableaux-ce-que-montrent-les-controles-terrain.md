@@ -31,7 +31,7 @@ Les procédures de modification de chantier que nous recommandons distinguent tr
 
 Un pied de poteau relève du deuxième niveau. Sur un chantier de poste électrique, un entrepreneur a traité le même écart par une demande technique le matin ; l'ingénierie a répondu dans la journée avec un croquis de rondelle épaisse soudée, et le levage a eu lieu le lendemain. Les solutions recevables sont connues : nouvelle platine percée à la bonne position ; trou surdimensionné avec rondelle épaisse soudée, si la note de calcul l'admet ; tige neuve par ancrage chimique, selon une note qui fixe produit, profondeur, détection des armatures et essai d'arrachement. Percer ou oxycouper au chantier sans plan n'en fait pas partie.
 
-L'exemplaire annoté en rouge sert à établir les plans conformes à exécution, et à la complétion mécanique chaque système est vérifié contre la dernière révision, annotations comprises. Une modification non écrite revient alors en réserve, ou ne revient pas du tout.
+L'exemplaire annoté en rouge sert à établir les plans de récolement, et à l'achèvement mécanique chaque système est vérifié contre la dernière révision, annotations comprises. Une modification non écrite revient alors en réserve, ou ne revient pas du tout.
 
 ## À l'usine de câbles : les essais qui ne se refont pas
 
@@ -43,7 +43,7 @@ L'**essai de tension** porte sur chaque longueur. Nous vérifions tension, duré
 ![Étuve d'allongement à chaud avec éprouvettes chargées](/assets/blog/terrain-cable-essai-hot-set.jpg)
 *Étuve d'allongement à chaud, éprouvettes lestées, régulateur à 200,0 °C. IEC 60811-507, polyéthylène réticulé : 15 minutes à 200 °C sous 20 N/cm², allongement sous charge au plus 175 %, rémanent au plus 15 %.*
 
-L'**allongement à chaud** dit si la réticulation est complète. Un défaut passe l'essai de tension sans se voir et se révèle des années plus tard, quand l'isolant flue sur un point chaud. C'est l'essai sur prélèvement à témoigner en priorité.
+L'**allongement à chaud** dit si la réticulation est complète. Un défaut passe l'essai de tension sans se voir et se révèle des années plus tard, quand l'isolant flue sur un point chaud. Si l'acheteur ne peut assister qu'à un seul essai sur prélèvement, c'est celui-là.
 
 ![Mise en place d'une éprouvette dans les mors d'une machine de traction](/assets/blog/terrain-cable-essai-traction-isolant.jpg)
 *Mise en place d'une éprouvette dans les mors (IEC 60811-501). Pour le polyéthylène réticulé, l'IEC 60502-1 demande au moins 12,5 N/mm² et 200 % d'allongement à la rupture.*
@@ -176,9 +176,7 @@ Le **volume injecté** vérifie la cohérence avec la pression, donc l'absence d
 
 Tous ces défauts ont été vus avec des instruments ordinaires, parce qu'un point d'arrêt était placé au bon moment. Dans un plan d'inspection, nous en cherchons un pour les essais de matière chez le câblier, le skid avant peinture finale et avant expédition, l'arrivée sur site avec contrôle du serrage, les tiges d'ancrage avant bétonnage puis avant levage, la platine avant calage, les soudures avant reprise de revêtement. Chacun avec son critère écrit, ses instruments étalonnés et une personne habilitée à refuser la libération. La procédure de modification de chantier, elle, doit dire qui décide de chaque type d'écart, et les monteurs la connaissent avant le premier levage.
 
-> **Leçon retenue.** Chaque défaut de cette série a été trouvé avec des instruments ordinaires, parce qu'un point d'arrêt était placé au bon moment.
->
-> **À relier à :** [FAT : ce que l'acheteur doit avoir vérifié avant de signer la note de libération](/blog/preparer-un-essai-de-reception-en-usine-fat.html) ; [Câbles reçus conformes en usine, claqués sur site : ce que le PV d'essais ne couvre pas](/blog/cables-de-l-usine-au-poteau-reception-expedition-risques.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+À lire aussi : [FAT : ce que l'acheteur doit avoir vérifié avant de signer la note de libération](/blog/preparer-un-essai-de-reception-en-usine-fat.html) ; [Câbles reçus conformes en usine, claqués sur site : ce que le PV d'essais ne couvre pas](/blog/cables-de-l-usine-au-poteau-reception-expedition-risques.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## Références
 
@@ -197,4 +195,4 @@ Tous ces défauts ont été vus avec des instruments ordinaires, parce qu'un poi
 
 ---
 
-Reindaxia assure la réception en usine, l'inspection avant expédition et la supervision de chantier pour le compte des maîtres d'ouvrage et des entrepreneurs, avec des plans d'inspection construits sur les spécifications du projet. [Demander une inspection](/contact.html?besoin=inspection).
+Reindaxia inspecte les skids, câbles et tableaux chez le fabricant et supervise leur pose sur le chantier. [Demander une inspection](/contact.html?besoin=inspection).

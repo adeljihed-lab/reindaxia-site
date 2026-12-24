@@ -85,8 +85,8 @@ Après les essais et pendant les arrêts, l'eau reste dans les points bas. Les p
 
 Sous le dépôt, le milieu se confine. L'oxygène s'épuise, les chlorures migrent et s'accumulent, le pH baisse, et le film passif cède. Des bactéries peuvent accélérer cet amorçage. Faute de repassivation, la piqûre s'approfondit sous la surface jusqu'au percement. La zone voisine de la soudure cède en premier parce que la coloration thermique et l'appauvrissement en chrome dû au soudage réduisent sa résistance lorsque la surface n'a pas été décapée et repassivée.
 
-![Schéma du mécanisme de corrosion sous dépôt](/assets/blog/inox-316l-mecanisme-sous-depot.svg)
-*Figure 4. Mécanisme retenu : stagnation, dépôt retenu par le bourrelet de soudure, confinement et piqûre en caverne.*
+![Coupe d'un tube avec eau stagnante, dépôt et piqûre près du cordon](/assets/blog/inox-316l-mecanisme-sous-depot.svg)
+*Figure 4. Coupe du tube à l'arrêt et détail de la génératrice inférieure : le dépôt retenu par le bourrelet, la piqûre à côté du cordon.*
 
 La cause traversait plusieurs phases du projet : une conception sans pente, une épreuve suivie d'un séchage insuffisant, une préservation non surveillée, une mise en service intermittente. Aucune équipe n'avait commis de faute grave prise isolément. Aucune modification des modes opératoires de soudage n'était nécessaire.
 
@@ -111,9 +111,7 @@ Le séchage après épreuve mérite un point d'arrêt à lui seul dans le plan d
 
 Sur un réseau inox en eau chlorurée, nous demandons désormais trois documents avant de signer la fin des essais : l'analyse de l'eau d'épreuve, l'enregistrement de vidange et de séchage, et le programme de préservation jusqu'à la mise en service. Si une fuite apparaît malgré tout, la première étape reste la même : répartir les défaillances par soudeur, par position et par fluide à partir des enregistrements qualité existants, avant de commander la moindre réparation.
 
-> **Leçon retenue.** Avant de refaire des soudures, répartir les fuites par soudeur, position et fluide : les données qualité existantes ont désigné la cause avant le laboratoire.
->
-> **À relier à :** [Rebouilleur inox percé : prélever quatre tubes avant d'en boucher cent](/blog/corrosion-sous-contrainte-chlorures-echangeur.html) ; [Massifs en béton menacés de démolition : reprendre la maîtrise avec ISO 10005 et Six Sigma](/blog/qualite-construction-iso-10005-six-sigma-pmbok-beton.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+À lire aussi : [Rebouilleur inox percé : prélever quatre tubes avant d'en boucher cent](/blog/corrosion-sous-contrainte-chlorures-echangeur.html) ; [Massifs en béton menacés de démolition : reprendre la maîtrise avec ISO 10005 et Six Sigma](/blog/qualite-construction-iso-10005-six-sigma-pmbok-beton.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## Références utiles
 
@@ -125,4 +123,4 @@ Sur un réseau inox en eau chlorurée, nous demandons désormais trois documents
 
 ---
 
-Reindaxia accompagne les maîtres d'ouvrage et les entrepreneurs dans l'analyse des non-conformités et des défaillances, la rédaction des plans d'inspection et d'essais, et la préparation des épreuves et de la mise en service. [Parlons de votre projet](/contact.html?besoin=qualite).
+Reindaxia analyse des défaillances pour des maîtres d'ouvrage et des entrepreneurs : relevé des données existantes, choix des prélèvements, lecture du rapport de laboratoire, avis de réparation. [Décrire la défaillance](/contact.html?besoin=qualite).

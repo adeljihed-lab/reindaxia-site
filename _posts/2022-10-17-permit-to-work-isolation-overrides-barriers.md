@@ -26,8 +26,8 @@ Lord Cullen's public inquiry identified many contributing factors, from platform
 
 All three protect against the same event: energy or hazardous material reaching people who believe it is not there. When we audit them, we treat them as a single barrier and look first at the points where they hand information to each other.
 
-![Permit, isolation and overrides](/assets/blog/ptw-isolation-overrides.svg)
-*Figure 1. Three procedures, one barrier: information gets lost at the interfaces and at shift handover.*
+![Timeline of three registers across a shift handover](/assets/blog/ptw-isolation-overrides.svg)
+*Figure 1. Permit, isolation and override registers over one day. Two entries are still open at handover.*
 
 ## Permit to work under HSG250
 
@@ -94,9 +94,7 @@ To test whether these rules hold, we recommend a monthly walk-through by the are
 
 The handover line is the quickest test. Ask the night shift supervisor, at the start of the shift and without notice, to list what is under permit, what is isolated and what is bypassed in the area. Then compare the answer with the three registers and with the plant. If the supervisor needs more than a few minutes, or the three sources disagree, the barrier is not working as designed, however complete the procedures look.
 
-> **Lesson learned.** Permit, isolation and override registers fail together, so they must be read together, at every handover.
->
-> **Related stories:** [Modifications et dérogations : la vanne « sans importance » qui demande une analyse](/blog/gestion-des-modifications-derogations-regles-techniques.html); [Mechanical completion: why the certificate curve stays flat when construction is done](/blog/mechanical-completion-securiser-avancement-et-securite.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+Related reading: [Modifications et dérogations : la vanne « sans importance » qui demande une analyse](/blog/gestion-des-modifications-derogations-regles-techniques.html); [Mechanical completion: why the certificate curve stays flat when construction is done](/blog/mechanical-completion-securiser-avancement-et-securite.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## References
 
@@ -108,4 +106,4 @@ The handover line is the quickest test. Ask the night shift supervisor, at the s
 
 ---
 
-Reindaxia audits permit-to-work, isolation and override systems on industrial and construction sites, and supports their improvement with field supervision and training. [Talk to us](/en.html#contact).
+Reindaxia audits permit, isolation and override registers on site, side by side, and reports what they do not say to each other. [Ask for an audit](/en.html#contact).

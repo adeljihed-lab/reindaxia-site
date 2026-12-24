@@ -35,8 +35,8 @@ The site needs quick answers and the project needs control. We reconcile the two
 | **Technical query (TQ)** | Routing, support, material, erection detail; deviation from an owner standard | Contractor's engineering; the owner for deviations from its standards | Numbered TQ, written reply, document revision |
 | **Red-line mark-up** | Final position of an instrument, routing adjustment with no functional effect, measured dimensions | Contractor's supervisor, after engineering advice when in doubt | Stamped and signed master copy |
 
-![Decision routes for site changes](/assets/blog/site-changes-decision-routes.svg)
-*Figure 1. Choosing the route for a field change: management of change, technical query or red-line mark-up, all ending in the as-built set checked at mechanical completion.*
+![Piping isometric with a red reroute over a cable tray](/assets/blog/site-changes-decision-routes.svg)
+*Figure 1. The reroute from the opening case, redrawn as an isometric, with the three routes a field change can take.*
 
 **Management of change** covers anything that touches safety, the process, performance or contract scope. It needs a risk assessment, often a partial HAZOP review following the IEC 61882 method, a decision by project management and the owner's agreement. It is slow by design. The trap to watch for is a significant change split into several technical queries to avoid it. On a utilities unit, a relocated relief valve outlet went through three separate TQs, one for the nozzle, one for the support, one for the routing, and nobody checked where the discharge now pointed until the HAZOP close-out. The quality team should read open TQs by system, not one by one, to catch this.
 
@@ -90,9 +90,7 @@ A TQ register with dates and replies is therefore also the contract file: who as
 - Every change linked to its contractual effect and, where needed, notified within the time limit.
 - Three indicators reviewed monthly: open TQs and their age, mark-ups not yet incorporated, deviations found during completion walkdowns. When the second figure keeps rising during construction, expect acceptance difficulties a few months later.
 
-> **Lesson learned.** The small field changes nobody routed are the ones that resurface at mechanical completion, with no drawing, no notice and no owner.
->
-> **Related stories:** [Mechanical completion: why the certificate curve stays flat when construction is done](/blog/mechanical-completion-securiser-avancement-et-securite.html); [Modifications et dérogations : la vanne « sans importance » qui demande une analyse](/blog/gestion-des-modifications-derogations-regles-techniques.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+Related reading: [Mechanical completion: why the certificate curve stays flat when construction is done](/blog/mechanical-completion-securiser-avancement-et-securite.html); [Modifications et dérogations : la vanne « sans importance » qui demande une analyse](/blog/gestion-des-modifications-derogations-regles-techniques.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## References
 
@@ -103,4 +101,4 @@ A TQ register with dates and replies is therefore also the contract file: who as
 
 ---
 
-Reindaxia supports owners and contractors in project control, document and contract management, and the preparation of mechanical completion and handover dossiers. [Talk to us](/en.html#contact).
+Reindaxia reviews change registers and red-line sets ahead of mechanical completion, for owners and contractors. [Send us your question](/en.html#contact).

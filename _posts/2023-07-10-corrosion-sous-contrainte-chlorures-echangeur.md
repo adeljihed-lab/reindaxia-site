@@ -51,8 +51,8 @@ La concentration est le point dangereux. Un fluide faiblement chloruré devient 
 
 Le molybdène du 316L améliore la résistance aux piqûres, **pas** celle à la corrosion sous contrainte. Un 316L n'est pas sensiblement plus résistant qu'un 304L à la fissuration par les chlorures. Les nuances nettement plus résistantes sont les duplex (2205), les super-duplex, les super-austénitiques à 6 % de molybdène et les alliages à forte teneur en nickel. Commander un faisceau neuf en 316L sans avoir confirmé le mécanisme revient à reproduire les conditions de la première défaillance.
 
-![Les trois conditions de la corrosion sous contrainte](/assets/blog/cscc-trois-conditions-echangeur.svg)
-*Figure 4. Les trois conditions simultanées de la corrosion sous contrainte par les chlorures, et la zone critique d'un faisceau près de la plaque tubulaire.*
+![Quatre coupes de paroi montrant fissuration, piqûre, fatigue et érosion](/assets/blog/cscc-trois-conditions-echangeur.svg)
+*Figure 4. Ce que l'on cherche sur la coupe d'un tube : chaque mécanisme laisse une trace différente.*
 
 ## Ce qui a été demandé au maître d'ouvrage et au réparateur
 
@@ -87,9 +87,7 @@ Notre proposition est de réparer et de comprendre en parallèle. Prélever troi
 
 La carte de la plaque tubulaire est l'outil le moins coûteux de toute cette démarche. Tenue à jour à chaque arrêt, avec la position des tubes bouchés et la date, elle montre si le mécanisme est toujours actif, s'il reste localisé et à quelle vitesse l'échangeur approche de sa limite de bouchage. Dans ce cas, elle désignait déjà la moitié inférieure du faisceau avant toute analyse de laboratoire. Sur une raffinerie où nous avons repris l'historique d'un échangeur de tête de colonne, les cartes des arrêts précédents existaient sur des feuilles séparées, sans date ni orientation ; superposées, elles montraient une progression régulière depuis l'entrée côté calandre que personne n'avait vue. Une carte par arrêt, datée, orientée et classée avec le rapport d'inspection, suffit à faire parler l'équipement.
 
-> **Leçon retenue.** Prélever quatre tubes coûte moins cher que d'en boucher cent sans savoir pourquoi ils ont percé ; la carte des tubes bouchés le montrait déjà.
->
-> **À relier à :** [Fuites aux soudures d'un réseau inox 316L : avant de refaire les joints, lire les données](/blog/analyse-de-defaillance-fuites-inox-316l.html) ; [The Performance Certificate is won at taking over: FIDIC Clauses 9 to 11, read backwards](/blog/fidic-tests-on-completion-taking-over-defects-period-quality-engineer.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+À lire aussi : [Fuites aux soudures d'un réseau inox 316L : avant de refaire les joints, lire les données](/blog/analyse-de-defaillance-fuites-inox-316l.html) ; [The Performance Certificate is won at taking over: FIDIC Clauses 9 to 11, read backwards](/blog/fidic-tests-on-completion-taking-over-defects-period-quality-engineer.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## Références utiles
 
@@ -101,4 +99,4 @@ La carte de la plaque tubulaire est l'outil le moins coûteux de toute cette dé
 
 ---
 
-Reindaxia assiste les maîtres d'ouvrage et les exploitants lors des arrêts, des inspections d'équipements et des réparations : définition des contrôles, revue des dossiers de réparation, analyse des défaillances et spécification des remplacements. [Parlons de votre installation](/contact.html?besoin=inspection).
+Avant un arrêt, Reindaxia prépare avec l'exploitant la liste des contrôles et des prélèvements, puis relit le dossier de réparation. [Décrire l'équipement](/contact.html?besoin=inspection).

@@ -5,9 +5,9 @@ category: Audits et ISO 9001
 keywords: [audit, audit interne, audit de certification, audit fournisseur, audit technique, ISO 19011, ISO/IEC 17021-1, ISO 9001, ISO 14001, ISO 45001, système de management intégré, QHSE, non-conformité, non-conformité majeure, non-conformité mineure, constat d'audit, preuve d'audit, analyse des causes, cinq pourquoi, action corrective, efficacité, auditeur, Lead Auditor, IRCA, CQI, Tunisie, Afrique du Nord]
 ---
 
-En réunion de clôture, le directeur général pose presque toujours la même question : « Combien de majeures ? » C'est une question légitime, puisque le certificat en dépend. C'est rarement la plus utile. Un auditeur expérimenté passe ses journées d'audit à chercher autre chose : l'endroit où la maîtrise se rompt entre ce que l'entreprise a écrit et ce qu'elle fait. Si cet endroit est sur le chantier, la question pour la direction n'est plus le certificat. Elle devient : que se passera-t-il le jour où un contrôle manquant coïncidera avec une situation dangereuse ?
+En réunion de clôture, le directeur général pose presque toujours la même question : « Combien de majeures ? » C'est une question légitime, puisque le certificat en dépend. C'est rarement la plus utile. Un auditeur expérimenté passe ses journées d'audit à chercher autre chose : l'endroit où la maîtrise se rompt entre ce que l'entreprise a écrit et ce qu'elle fait. Si cet endroit est sur le chantier, la direction devrait plutôt demander ce qui se passera le jour où un contrôle manquant coïncidera avec une situation dangereuse.
 
-Voici comment nous raisonnons, de la preuve au constat et du constat à l'action, et ce que nous conseillons à une direction de demander à son auditeur.
+Cet article explique comment un auditeur construit un constat, et ce qu'une direction peut lui demander en réunion de clôture.
 
 ## Lire les écarts par l'endroit où ils se produisent
 
@@ -17,7 +17,7 @@ Le même regroupement vaut dans un atelier. Chez un fabricant de réservoirs, de
 
 ## Ce qu'un audit permet de conclure
 
-ISO 19011 définit l'audit comme un processus **méthodique, indépendant et documenté** permettant d'obtenir des preuves objectives et de les évaluer pour déterminer dans quelle mesure les critères d'audit sont satisfaits. Reprenons la définition d'ISO 19011, terme par terme :
+ISO 19011 définit l'audit comme un processus **méthodique, indépendant et documenté** permettant d'obtenir des preuves objectives et de les évaluer pour déterminer dans quelle mesure les critères d'audit sont satisfaits. Chaque terme compte :
 
 - **méthodique** : un programme, un plan, un échantillonnage raisonné ;
 - **indépendant** : l'auditeur n'audite pas son propre travail ;
@@ -47,8 +47,8 @@ Les organismes de certification sont encadrés par ISO/IEC 17021-1 et par leur a
 
 Le certificat atteste qu'un système conforme existe et fonctionne sur l'échantillon audité, en quelques jours par an. Les audits internes et techniques vont là où l'organisme ne va pas, plus souvent et plus en profondeur. Une entreprise qui ne compte que sur l'audit de certification découvre ses écarts par ses clients.
 
-![Anatomie d'une non-conformité](/assets/blog/audit-anatomie-non-conformite.svg)
-*Figure 1. Les trois éléments d'un constat, les deux réponses qu'il appelle, et la vérification qui ferme la boucle.*
+![Fiche d'écart remplie avec quatre annotations en rouge](/assets/blog/audit-anatomie-non-conformite.svg)
+*Figure 1. Une fiche d'écart type. La correction et l'action corrective occupent deux cases distinctes.*
 
 ## Un constat que l'on peut traiter
 
@@ -102,9 +102,7 @@ Avant l'audit, demander que le plan d'audit montre la répartition du temps par 
 
 En réunion de clôture, après le décompte des majeures, poser deux questions : où se situent les écarts, au siège ou sur le terrain, et lesquels pourraient conduire à un accident ou à une réclamation client. Puis exiger que chaque action corrective porte sa preuve d'efficacité et sa date de vérification, et faire revoir chaque mois les écarts ouverts depuis plus de trois mois.
 
-> **Leçon retenue.** Le nombre de majeures dit si le certificat est maintenu ; l'endroit où se trouvent les écarts dit où le prochain incident se prépare.
->
-> **À relier à :** [ISO 9001:2026 : peu de texte nouveau, mais il vise la direction](/blog/iso-9001-2026-ce-qui-change.html) ; [API Q2 2026 : cinq nouveautés relues à travers un audit de 2025](/blog/api-q2-troisieme-edition-services-site-de-puits.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+À lire aussi : [ISO 9001:2026 : peu de texte nouveau, mais il vise la direction](/blog/iso-9001-2026-ce-qui-change.html) ; [API Q2 2026 : cinq nouveautés relues à travers un audit de 2025](/blog/api-q2-troisieme-edition-services-site-de-puits.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## Références
 
@@ -116,4 +114,4 @@ En réunion de clôture, après le décompte des majeures, poser deux questions 
 
 ---
 
-Reindaxia conduit des audits internes, fournisseurs et techniques, prépare les entreprises aux audits de certification et forme leurs auditeurs internes. Nos auditeurs ont suivi le cours ISO 9001 Lead Auditor certifié CQI et IRCA. [Parlons de votre besoin](/contact.html?besoin=audit).
+Reindaxia réalise des audits internes, des audits de fournisseurs et des audits à blanc avant certification. Nos auditeurs ont suivi le cours ISO 9001 Lead Auditor certifié CQI et IRCA. [Demander un audit](/contact.html?besoin=audit).

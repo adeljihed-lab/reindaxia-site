@@ -11,8 +11,8 @@ Aucun choix n'était irrégulier. Aucun n'avait été justifié par écrit, alor
 
 Le décret n° 2014-1039 du 13 mars 2014 a des délais courts et de nombreuses causes d'élimination. Nous le suivons dans l'ordre d'un marché, en nous arrêtant là où, des deux côtés, on perd des semaines.
 
-![Parcours d'un marché public tunisien](/assets/blog/marches-publics-tunisie-parcours.svg)
-*Figure 1. Le parcours d'un marché public, du besoin à la clôture, avec les délais du décret n° 2014-1039.*
+![Quatre délais du décret représentés par des carrés de dix jours](/assets/blog/marches-publics-tunisie-parcours.svg)
+*Figure 1. Quatre délais du décret n° 2014-1039, dessinés à la même échelle.*
 
 ## Le cadre en quelques lignes
 
@@ -20,7 +20,7 @@ Le socle est le décret n° 2014-1039, modifié et complété depuis, notamment 
 
 L'exécution relève des cahiers des clauses administratives générales (CCAG) de chaque nature de marché. La **Haute instance de la commande publique** (HAICOP) regroupe l'Observatoire national des marchés publics (ONMP), la commission supérieure de contrôle et d'audit des marchés et le comité de suivi et d'enquête ; s'y ajoutent les commissions de contrôle départementales, régionales et internes. Pour un marché financé par un bailleur international, l'accord de financement peut rendre applicables les règles du bailleur : à vérifier avant de rédiger quoi que ce soit.
 
-## Le besoin : là où se préparent les avenants
+## Un besoin mal défini finit en avenant
 
 L'article 10 demande que les prestations répondent à la nature et à l'étendue des besoins, et que leurs caractéristiques techniques soient fixées avant la mise en concurrence. Cela impose deux disciplines.
 
@@ -72,7 +72,7 @@ La commission d'ouverture des plis siège en séance publique le jour de la date
 - les offres dont la soumission manque, n'est pas chiffrée ou pas signée ;
 - pour les marchés à prix unitaires, les offres sans bordereau des prix ou sans détail estimatif.
 
-Nous avons vu d'excellentes offres techniques écartées en séance pour une soumission non signée, et un fournisseur de câbles perdre un marché parce que son cautionnement provisoire expirait une semaine avant la fin de validité de l'offre. La parade est banale : une liste de contrôle des pièces, relue par une seconde personne la veille du dépôt, avec la date d'expiration de la garantie comparée à la durée de validité de l'offre.
+Nous avons vu d'excellentes offres techniques écartées en séance pour une soumission non signée, et un fournisseur de câbles perdre un marché parce que son cautionnement provisoire expirait une semaine avant la fin de validité de l'offre. Il suffit pourtant d'une liste de contrôle des pièces, relue par une seconde personne la veille du dépôt, avec la date d'expiration de la garantie comparée à la durée de validité de l'offre.
 
 ## L'évaluation : le moins-disant conforme, sauf exceptions
 
@@ -84,7 +84,7 @@ Trois situations reviennent en commission d'évaluation :
 - la **négociation des prix** est interdite à l'acheteur ; seule la commission de contrôle peut autoriser la négociation de certains prix excessifs dans une offre globalement acceptable ;
 - l'**égalité** entre les meilleures offres conduit à demander de nouvelles offres financières, et l'**entente** entre candidats à déclarer l'appel d'offres infructueux, après avis de la commission de contrôle.
 
-Sur un marché de fourniture de compteurs, l'offre la moins-disante était inférieure d'un tiers à l'estimation ; la commission l'a écartée en séance sans demander de justifications, et le candidat a obtenu la suspension de l'attribution. La demande écrite n'est pas une politesse : elle conditionne la régularité de l'élimination.
+Sur un marché de fourniture de compteurs, l'offre la moins-disante était inférieure d'un tiers à l'estimation ; la commission l'a écartée en séance sans demander de justifications, et le candidat a obtenu la suspension de l'attribution. La demande écrite conditionne la régularité de l'élimination.
 
 ## Le contrôle : écrire le rapport pendant la procédure
 
@@ -108,9 +108,7 @@ L'exécution suit le CCAG et le cahier des clauses administratives particulière
 
 Pour l'acheteur, nous relisons quatre points avant tout envoi : le besoin est-il au plan prévisionnel, l'allotissement est-il justifié, le délai d'exécution est-il expliqué, l'acceptabilité des prix repose-t-elle sur une estimation écrite ? Pour le soumissionnaire, la relecture porte sur la soumission signée et chiffrée, la garantie valable au-delà de la validité de l'offre, le bordereau et le détail estimatif présents, et les questions posées avant la date limite.
 
-> **Leçon retenue.** Quarante dossiers retirés pour trois offres reçues : le signal était dans la procédure, et il fallait le lire avant la commission.
->
-> **À relier à :** [Marchés publics d'infrastructures : les retards qui naissent loin du chantier](/blog/marches-publics-infrastructures-ou-se-jouent-les-retards.html) ; [Variation FIDIC et avenant public : deux horloges à caler avant d'instruire les travaux](/blog/variations-fidic-avenants-marches-publics-commissions-de-controle.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+À lire aussi : [Marchés publics d'infrastructures : les retards qui naissent loin du chantier](/blog/marches-publics-infrastructures-ou-se-jouent-les-retards.html) ; [Variation FIDIC et avenant public : faire avancer les deux dossiers avant les travaux](/blog/variations-fidic-avenants-marches-publics-commissions-de-controle.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## Références
 
@@ -124,4 +122,4 @@ Pour l'acheteur, nous relisons quatre points avant tout envoi : le besoin est-il
 
 ---
 
-[Parlons de votre marché](/contact.html?besoin=projet), ou découvrez notre [formation sur les marchés publics](/formations.html).
+Reindaxia prépare des dossiers d'appel d'offres et des rapports d'évaluation pour les acheteurs publics. [Nous écrire](/contact.html?besoin=projet) ou [voir la formation sur les marchés publics](/formations.html).

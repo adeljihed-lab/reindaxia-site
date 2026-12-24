@@ -10,8 +10,8 @@ On paper, the Engineer had 84 days to agree or determine each claim. On a public
 
 The contract said "FIDIC Conditions of Contract for Construction, 2017". The form was not the problem. What failed were the amendments made to it and the way its time limits were run. We see versions of the same story on roads, ports, hospitals and power lines, in Tunisia, in West and Central Africa and on bank-financed projects elsewhere, and the causes are nearly always the same few.
 
-![Red Book project control loop](/assets/blog/fidic-red-book-control-loop.svg)
-*Figure 1. Five Red Book mechanisms working as one project control loop.*
+![Twelve-month calendar of recurring Red Book obligations](/assets/blog/fidic-red-book-control-loop.svg)
+*Figure 1. What falls due, and how often, during the first year of a Red Book contract.*
 
 ## How a FIDIC contract loses its mechanics
 
@@ -53,8 +53,8 @@ When the parties disagree, the Engineer first consults them to reach agreement, 
 | Clerical errors | Reported within 14 days, corrected within 7 | |
 | Notice of Dissatisfaction | 28 days after receiving the determination | The determination becomes final and binding |
 
-![Sub-Clause 3.7 clocks](/assets/blog/fidic-3-7-clocks.svg)
-*Figure 2. The 3.7 clocks and their deemed outcomes.*
+![Dial split into 42, 42 and 28 days](/assets/blog/fidic-3-7-clocks.svg)
+*Figure 2. The time limits of Sub-Clause 3.7 and what silence means at each stage.*
 
 A determination binds both parties as soon as it is given, and an amount agreed or determined goes into the next payment certificate. The parties comply with it unless and until it is revised.
 
@@ -72,8 +72,8 @@ An extension of time is assessed against the accepted programme, using the metho
 
 The 2017 edition replaced ad hoc dispute boards with a **standing Dispute Avoidance/Adjudication Board**, appointed within 28 days of the Letter of Acceptance unless the Contract Data state otherwise, with fees shared equally. Under its procedural rules, it visits the site at intervals of between 70 and 140 days. At the joint request of the parties, it can give **informal assistance** on an issue before it becomes a dispute; neither the parties nor the board are bound by that view. If a dispute arises, referral follows within 42 days of a Notice of Dissatisfaction, the board gives its decision within 84 days, and the decision is binding unless and until revised.
 
-![DAAB two tracks](/assets/blog/fidic-daab-two-tracks.svg)
-*Figure 3. Avoidance first, adjudication if needed.*
+![Metro-style map with an avoidance line and a decision line](/assets/blog/fidic-daab-two-tracks.svg)
+*Figure 3. The two routes open to the parties once the DAAB is appointed.*
 
 Public employers often treat the board as a cost to cut. Visits are cancelled once members are appointed. On a highway interchange, three disputes were then referred together to members who had seen the site once, two years earlier; the hearings started with a week of site familiarisation at the parties' expense. A board that has visited regularly can decide a referral on facts it has already seen. On a water supply scheme, a single informal opinion from the board on the measurement of rock excavation, given during a routine visit, settled a question that would otherwise have grown into a claim over the following year.
 
@@ -90,9 +90,7 @@ In each of these cases, most of the damage was done before signature. The table 
 | Programme (8.3, 4.20, 8.4) | Programme requirements and delay analysis method in the Specification | Initial programme reviewed point by point; monthly reports answered; early warnings logged |
 | DAAB (Clause 21) | Members or selection process ready; fees budgeted | Visits kept; registers on every agenda; informal assistance used early |
 
-> **Lesson learned.** Most of the damage on a FIDIC public works contract is done before signature, in Particular Conditions that switch off the clocks.
->
-> **Related stories:** [Variation FIDIC et avenant public : deux horloges à caler avant d'instruire les travaux](/blog/variations-fidic-avenants-marches-publics-commissions-de-controle.html); [The Performance Certificate is won at taking over: FIDIC Clauses 9 to 11, read backwards](/blog/fidic-tests-on-completion-taking-over-defects-period-quality-engineer.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+Related reading: [Variation FIDIC et avenant public : faire avancer les deux dossiers avant les travaux](/blog/variations-fidic-avenants-marches-publics-commissions-de-controle.html); [The Performance Certificate is won at taking over: FIDIC Clauses 9 to 11, read backwards](/blog/fidic-tests-on-completion-taking-over-defects-period-quality-engineer.html); [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## References
 
@@ -106,4 +104,4 @@ In each of these cases, most of the damage was done before signature. The table 
 
 ---
 
-Reindaxia supports employers, Engineers and contractors on FIDIC contracts: review of Particular Conditions, determination files, programme review, claims registers and preparation for the dispute board. [Talk to us](/en.html#contact).
+Reindaxia reviews Particular Conditions before signature and keeps the notice and claims registers during the works. [Send us your question](/en.html#contact).

@@ -1,6 +1,6 @@
 ---
 title: "FAT : ce que l'acheteur doit avoir vérifié avant de signer la note de libération"
-description: "Préparer et témoigner une FAT : procédure approuvée, critères chiffrés, témoins compétents, interfaces testées, réserves classées."
+description: "Préparer une FAT et y assister : procédure approuvée, critères chiffrés, témoins compétents, interfaces testées, réserves classées."
 category: Inspection et FAT
 keywords: [FAT, essai de réception en usine, factory acceptance test, SAT, essai de réception sur site, IEC 62381, essais individuels, routine tests, IEC 62271-200, IEC 60076-1, ISO 9906, API 610, inspection d'équipements, inspection tierce partie, ISO/IEC 17020, ITP, plan d'inspection et d'essais, étalonnage, ISO/IEC 17025, liste de réserves, note de libération, release note, SCADA, relais de protection, IEC 61850, postes préfabriqués, réception d'équipements, Tunisie, Afrique du Nord, Afrique]
 ---
@@ -31,8 +31,8 @@ IEC 62381, consacrée aux systèmes d'automatisme des industries de procédé, d
 
 Un fournisseur qui présente ses rapports d'essais de type à la place d'une FAT confond deux choses : l'essai de type qualifie un modèle, la FAT vérifie le matériel commandé contre la spécification du contrat. Elle ne rattrape pas non plus une fabrication mal suivie : un débit conforme sur le banc ne dit rien d'une soudure qui n'a pas été radiographiée.
 
-![Croquis de la chaîne d'essais et de la libération](/assets/blog/fat-chaine-essais.svg)
-*Figure 1. La FAT entre les essais de type et la réception sur site, et ce qu'il faut réunir avant de libérer l'équipement.*
+![Dessin d'une usine, d'une barrière, d'un camion et d'un site](/assets/blog/fat-chaine-essais.svg)
+*Figure 1. L'équipement ne quitte l'usine qu'une fois la note de libération signée. Sous chaque lieu, ce qui doit y être fait.*
 
 ## Les quatre semaines qui précèdent l'essai
 
@@ -46,7 +46,7 @@ La qualité d'une FAT se décide avant le voyage. Nous vérifions cinq points, d
 
 **Les modifications sont closes.** Toute variante du fournisseur (matériau, composant, configuration) passe par une demande écrite et une acceptation formelle avant l'essai. Le jour J, le témoin vérifie que la configuration présentée est celle qui a été acceptée. C'est ce qui a manqué sur les postes préfabriqués.
 
-**La délégation couvre chaque technologie critique.** Appareillage, protection, automatisme, mécanique tournante : il faut au moins une personne compétente par domaine. Les représentants sont désignés à l'avance, leur disponibilité est confirmée et ils ont lu la procédure. Envoyer un seul généraliste sur un package électromécanique revient à témoigner la moitié de l'essai.
+**La délégation couvre chaque technologie critique.** Appareillage, protection, automatisme, mécanique tournante : il faut au moins une personne compétente par domaine. Les représentants sont désignés à l'avance, leur disponibilité est confirmée et ils ont lu la procédure. Envoyer un seul généraliste sur un package électromécanique revient à n'assister qu'à la moitié de l'essai.
 
 ## Sur le banc : où se cachent les défauts coûteux
 
@@ -108,7 +108,7 @@ Le procès-verbal signé ne suffit pas. Avant la note de libération, l'acheteur
 
 Beaucoup d'entreprises ne prévoient de FAT que lorsque le client l'exige ; le reste arrive sur site sans contrôle préalable. Nous avons vu des câbles souples livrés à la place de câbles armés, découverts à la réception des travaux, et des batteries défectueuses découvertes une fois posées.
 
-Plutôt que de multiplier les FAT, nous proposons un **plan de contrôle fournisseur** proportionné au risque : FAT témoignée pour les équipements critiques, revue documentaire et rapports d'essais du fabricant pour les autres, contrôle à réception avant toute pose. Le contrôle sur site est le plus tardif, donc le plus cher.
+Plutôt que de multiplier les FAT, nous proposons un **plan de contrôle fournisseur** proportionné au risque : FAT en présence de l'acheteur pour les équipements critiques, revue documentaire et rapports d'essais du fabricant pour les autres, contrôle à réception avant toute pose. Le contrôle sur site est le plus tardif, donc le plus cher.
 
 ## Liste de contrôle à emporter
 
@@ -121,9 +121,7 @@ Plutôt que de multiplier les FAT, nous proposons un **plan de contrôle fournis
 
 Si l'un des points de la première colonne manque quinze jours avant la date prévue, nous recommandons de décaler l'essai plutôt que d'y aller : un report d'une semaine coûte moins qu'une FAT à refaire ou qu'une reprise sur site.
 
-> **Leçon retenue.** Une signature de FAT engage sur ce que le témoin pouvait voir : un témoin sans compétence sur une technologie laisse passer ce que personne n'a commandé.
->
-> **À relier à :** [Platine repercée au chantier : 26 photos de contrôles, de l'usine à la mise sous tension](/blog/reception-skids-cables-tableaux-ce-que-montrent-les-controles-terrain.html) ; [Câbles reçus conformes en usine, claqués sur site : ce que le PV d'essais ne couvre pas](/blog/cables-de-l-usine-au-poteau-reception-expedition-risques.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+À lire aussi : [Platine repercée au chantier : 26 photos de contrôles, de l'usine à la mise sous tension](/blog/reception-skids-cables-tableaux-ce-que-montrent-les-controles-terrain.html) ; [Câbles reçus conformes en usine, claqués sur site : ce que le PV d'essais ne couvre pas](/blog/cables-de-l-usine-au-poteau-reception-expedition-risques.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## Références
 
@@ -137,4 +135,4 @@ Si l'un des points de la première colonne manque quinze jours avant la date pr�
 
 ---
 
-Reindaxia témoigne les essais de réception en usine et sur site pour le compte de l'acheteur, prépare les procédures et les plans de contrôle fournisseurs, en Tunisie, en Afrique du Nord et à l'étranger. [Décrivez-nous votre besoin](/contact.html?besoin=inspection).
+Pour une réception en usine, envoyez-nous la commande, la procédure d'essai et la date prévue. Reindaxia relit la procédure, assiste aux essais pour l'acheteur et rédige la liste des réserves. [Décrire l'équipement](/contact.html?besoin=inspection).

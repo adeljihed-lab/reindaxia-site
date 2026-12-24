@@ -35,8 +35,8 @@ La **directive 1999/92/CE** protège les travailleurs. Elle oblige l'employeur �
 
 La **directive 2014/34/UE** concerne le matériel : exigences essentielles de sécurité, procédures d'évaluation de la conformité, organismes notifiés pour les catégories les plus exigeantes, marquage. Hors d'Europe, le système **IECEx** et la série **IEC 60079** jouent un rôle équivalent, avec la certification du matériel, des ateliers de réparation et des compétences des personnes.
 
-![Zones ATEX et marquage](/assets/blog/atex-zones-marquage.svg)
-*Figure 1. Zones schématiques autour d'un bac de stockage, et lecture d'un marquage de matériel.*
+![Plan de zones hachuré autour d'un bac et marquage Ex décodé](/assets/blog/atex-zones-marquage.svg)
+*Figure 1. Zones autour d'un bac de stockage, en élévation, et lecture d'un marquage de matériel. Schéma de principe.*
 
 ## Le cadre tunisien
 
@@ -88,9 +88,7 @@ Nous conseillons d'appliquer volontairement la démarche européenne ou IECEx, m
 
 Pour tout skid comportant du matériel Ex, nous demandons trois lignes dans le plan d'inspection et d'essais : une inspection Ex à l'arrivée sur site des éléments démontés pour le transport et des raccordements faits sur place, la vérification de chaque scellé et de chaque entrée de câble contre le registre Ex du fabricant, et une règle d'extension d'échantillonnage signée avant la livraison. Sans ces lignes, la documentation du constructeur atteste un état que le matériel n'a plus.
 
-> **Leçon retenue.** Le certificat Ex atteste l'état du matériel à l'usine ; démontage, transport et raccordements sur site peuvent le défaire.
->
-> **À relier à :** [Platine repercée au chantier : 26 photos de contrôles, de l'usine à la mise sous tension](/blog/reception-skids-cables-tableaux-ce-que-montrent-les-controles-terrain.html) ; [FAT : ce que l'acheteur doit avoir vérifié avant de signer la note de libération](/blog/preparer-un-essai-de-reception-en-usine-fat.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+À lire aussi : [Platine repercée au chantier : 26 photos de contrôles, de l'usine à la mise sous tension](/blog/reception-skids-cables-tableaux-ce-que-montrent-les-controles-terrain.html) ; [FAT : ce que l'acheteur doit avoir vérifié avant de signer la note de libération](/blog/preparer-un-essai-de-reception-en-usine-fat.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## Références
 
@@ -108,4 +106,4 @@ Pour tout skid comportant du matériel Ex, nous demandons trois lignes dans le p
 
 ---
 
-Reindaxia accompagne les exploitants et les entreprises dans la démarche ATEX : revue des classements de zones, inspection initiale et périodique des installations, contrôle des installations électriques en zone, levée des réserves avant mise en service. [Parlons de votre projet](/contact.html?besoin=hse).
+Reindaxia relit les classements de zones et contrôle le matériel et les raccordements Ex avant la mise sous tension. [Demander un contrôle](/contact.html?besoin=hse).

@@ -7,8 +7,6 @@ keywords: [gestion des modifications, management of change, MoC, dérogation, de
 
 « Faut-il vraiment ouvrir une demande de modification pour ajouter une vanne d'isolement ? » La question revient dans presque chaque audit de site de procédé, posée le plus souvent par un responsable de maintenance. L'ajout doit faciliter les permutations entre deux échangeurs. Il demande une demi-journée de travaux, alors que le circuit de modification exige plusieurs signatures et une réunion d'analyse. Notre réponse est oui, et nous racontons Geismar, où des vannes de ce type, ajoutées sans analyse, ont fini par isoler un rebouilleur de sa soupape.
 
-> **En bref.** Une modification ou une dérogation mal encadrée figure dans la chaîne causale de nombreux accidents majeurs. Le circuit peut rester léger, à condition que la personne qui propose ne soit jamais seule à décider, que l'effet sur les risques soit analysé, et que toute situation temporaire ait une date de fin suivie.
-
 ## Le test du remplacement à l'identique
 
 La première difficulté est de reconnaître une modification. Le critère le plus sûr est négatif : tout ce qui n'est pas un **remplacement à l'identique** (même pièce, même matériau, mêmes caractéristiques) est une modification. Une vanne d'un autre fabricant avec un autre matériau de garniture, une consigne de régulation déplacée, un logiciel mis à jour, une équipe réduite d'un poste : tout cela entre dans le circuit.
@@ -34,8 +32,8 @@ Les changements qui échappent au circuit sont presque toujours ceux qu'on a jug
 
 Aucune de ces trois modifications n'avait fait l'objet d'une analyse proportionnée à ses conséquences possibles.
 
-![Circuit d'une modification](/assets/blog/moc-circuit-trois-familles.svg)
-*Figure 1. Les cinq étapes d'une modification, et les trois familles de changements illustrées par trois accidents.*
+![Schéma simplifié de deux rebouilleurs, l'un isolé par une vanne fermée](/assets/blog/moc-circuit-trois-familles.svg)
+*Figure 1. Geismar, schéma simplifié. La vanne fermée sépare le rebouilleur en attente de la soupape.*
 
 ## Ce que les référentiels exigent
 
@@ -94,9 +92,7 @@ Deux de ces indices suffisent en général à montrer que le circuit existe sur 
 
 Sur un site existant, le premier contrôle utile prend une heure : sortir la liste des modifications temporaires et des dérogations ouvertes, et vérifier pour chacune la date d'échéance et le nom de l'approbateur. Les lignes sans échéance ou à échéance dépassée sont les premières à traiter. À Flixborough, la tuyauterie provisoire était en service depuis environ deux mois sans qu'aucun calcul ait été fait.
 
-> **Leçon retenue.** Une modification temporaire sans date d'échéance devient permanente sans avoir été calculée : Flixborough a commencé ainsi.
->
-> **À relier à :** [Site changes on EPC projects: the small ones cost the most at mechanical completion](/blog/gestion-des-modifications-chantier-contrat-epc.html) ; [Permit to work, isolation and overrides: why three registers must be read as one](/blog/permit-to-work-isolation-overrides-barriers.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+À lire aussi : [Site changes on EPC projects: the small ones cost the most at mechanical completion](/blog/gestion-des-modifications-chantier-contrat-epc.html) ; [Permit to work, isolation and overrides: why three registers must be read as one](/blog/permit-to-work-isolation-overrides-barriers.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## Références
 
@@ -110,4 +106,4 @@ Sur un site existant, le premier contrôle utile prend une heure : sortir la lis
 
 ---
 
-Reindaxia aide les exploitants et les entreprises à structurer la gestion des modifications et des dérogations, à conduire les revues de sécurité avant démarrage et à auditer ces processus sur le terrain. [Parlons de votre projet](/contact.html?besoin=projet).
+Reindaxia audite les registres de modifications et de dérogations, et participe aux revues de sécurité avant démarrage. [Nous écrire](/contact.html?besoin=projet).

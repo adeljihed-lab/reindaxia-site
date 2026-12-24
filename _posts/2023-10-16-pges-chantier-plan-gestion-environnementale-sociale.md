@@ -26,8 +26,8 @@ Le PGES de chantier est le dernier maillon d'une chaîne de documents dont l'ent
 
 Les bailleurs encadrent cette chaîne par leurs propres règles : les normes de performance de la Société financière internationale (2012), le cadre environnemental et social de la Banque mondiale (approuvé en 2016, en vigueur depuis le 1er octobre 2018) et ses dix normes, les systèmes de sauvegardes des banques régionales de développement, et les directives environnementales, sanitaires et sécuritaires du groupe de la Banque mondiale. Tous exigent que l'entreprise dispose d'un système de gestion environnementale et sociale proportionné aux risques et appliqué sur le terrain. Un engagement de l'EIES qui ne se retrouve pas dans le PGES de chantier n'a en pratique aucun responsable.
 
-![PGES de chantier](/assets/blog/pges-chaine-cycle.svg)
-*Figure 1. La chaîne documentaire, du PGES du projet aux plans par site, et le cycle mensuel qui fait vivre le PGES de chantier.*
+![Compte à rebours de J-30 à J0](/assets/blog/pges-chaine-cycle.svg)
+*Figure 1. Les délais du projet cité en introduction, comptés à partir de l'ordre de service.*
 
 ## Ce qui arrive quand le plan reste générique
 
@@ -87,9 +87,7 @@ La plupart de ces défauts se corrigent en amont. Nous conseillons de partir de 
 
 Quand l'ordre de service dépend de l'approbation du PGES, le calendrier se gère à rebours. Nous recommandons de bloquer, dans le planning de chaque site, une semaine de rédaction et de vérification sur place avant la date de soumission, et de faire relire le plan par le chef de chantier qui l'appliquera. Un plan qui décrit les vraies installations, les vrais engins et les vraies filières de déchets passe en général la première revue, et c'est lui qui sert ensuite de base au rapport mensuel.
 
-> **Leçon retenue.** Quand l'ordre de service dépend du PGES, le planning se gère à rebours, et un plan qui décrit le vrai chantier passe la première revue.
->
-> **À relier à :** [Plan HSE de projet : comment juger en une heure s'il protégera le chantier](/blog/plan-hse-projet-structure-mise-en-oeuvre.html) ; [Marchés publics d'infrastructures : les retards qui naissent loin du chantier](/blog/marches-publics-infrastructures-ou-se-jouent-les-retards.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
+À lire aussi : [Plan HSE de projet : comment juger en une heure s'il protégera le chantier](/blog/plan-hse-projet-structure-mise-en-oeuvre.html) ; [Marchés publics d'infrastructures : les retards qui naissent loin du chantier](/blog/marches-publics-infrastructures-ou-se-jouent-les-retards.html) ; [Retour d'expérience projet : quand la leçon écrite n'atteint pas le projet suivant](/blog/gestion-des-connaissances-projet-iso-pmbok-retour-experience.html).
 
 ## Références
 
@@ -102,4 +100,4 @@ Quand l'ordre de service dépend de l'approbation du PGES, le calendrier se gèr
 
 ---
 
-Reindaxia aide les entreprises à construire et à mettre en œuvre leurs PGES de chantier, à préparer les réponses aux commentaires des maîtres d'ouvrage et des ingénieurs conseils, et à auditer leur application sur le terrain. [Parlons de votre projet](/contact.html?besoin=hse).
+Reindaxia rédige des PGES de chantier, prépare les réponses à l'ingénieur conseil et vérifie l'application sur site. [Nous envoyer les commentaires reçus](/contact.html?besoin=hse).
